@@ -79,8 +79,8 @@ def main():
     text = replace_section(text, "ACTIVITY", f"{stats}\n\n{chart}")
     ASSETS.mkdir(parents=True, exist_ok=True)
     for theme, ink, accent, surface in [
-        ("light", "#25342e", "#365d53", "#f5f7f5"),
-        ("dark", "#e4ece7", "#a8c6b8", "#1a2421"),
+        ("light", "#562135", "#c3829e", "#ffe7de"),
+        ("dark", "#ffe7de", "#e9b1cd", "#562135"),
     ]:
         (ASSETS / f"languages-{theme}.svg").write_text(language_chart(languages, ink, accent, surface))
     readme.write_text(text)

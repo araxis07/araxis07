@@ -1,36 +1,36 @@
+<img src="assets/sakura/spring.svg" width="100%" alt="Cherry blossoms above a lakeside footbridge and Mount Fuji.">
+
 # Pavornprat Mokarat
 
-**Full-stack developer from Thailand.** I build web applications for restaurant teams, people working with documents, and travellers planning their first visit to Japan.
+**Full-stack developer from Thailand.** I work with React, Node.js, and PostgreSQL. My projects include a guide to Japan, a restaurant reservation system, and a search tool for private documents.
 
 [Portfolio](https://araxis07.github.io/) · [Repositories](https://github.com/araxis07?tab=repositories) · [Resume](https://canva.link/j33ybwperioom0j) · [LinkedIn](https://www.linkedin.com/in/pavornprat/) · [Email](mailto:pavornprat.aa@gmail.com)
+
+## Featured project · Japan Travel
+
+How do you take a day’s itinerary with you when you lose your connection? In Japan Travel, you can save stops and accommodation in your browser, then download the plan to read offline. The guide covers all 47 prefectures in eight languages.
+
+<a href="https://araxis07.github.io/#case-study-japan-travel"><img src="assets/work/japan-travel-home.webp" width="600" alt="The Thai edition of Japan Travel with its introduction and a street photograph of Kyoto."></a>
+
+[Case study](https://araxis07.github.io/#case-study-japan-travel) · [Source code](https://github.com/araxis07/Website-Japan) · Next.js, TypeScript, Leaflet
 
 ## Selected work
 
 ### Siam Luxe
 
-I built the reservation flow for a multilingual Thai restaurant platform. Guests can compare dates and seating areas before booking. The same application gives staff tools to manage reservations and orders.
+I built the reservation flow for a multilingual Thai restaurant platform. Guests can compare dates and seating areas before booking. Staff manage reservations and orders in the same application.
 
-[Code](https://github.com/araxis07/Siam-Luxe) · [Case study](https://araxis07.github.io/#case-study-siam) · Next.js, TypeScript, Supabase, PostgreSQL
-
-<a href="https://github.com/araxis07/Siam-Luxe/blob/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/visual-smoke.spec.ts-snapshots/reservation-calendar-chromium-darwin.png"><img src="assets/work/siam-reservations.webp" width="570" alt="Siam Luxe reservation screen in Thai. A ten-day booking calendar sits beside the availability for each seating area."></a>
-
-<sub>Detail from the Thai reservation screen. Select the image to see the full page.</sub>
+[Reservation screen](https://github.com/araxis07/Siam-Luxe/blob/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/visual-smoke.spec.ts-snapshots/reservation-calendar-chromium-darwin.png) · [Case study](https://araxis07.github.io/#case-study-siam) · [Source code](https://github.com/araxis07/Siam-Luxe)
 
 ### AI Knowledge Base
 
-When someone asks a question about a document, they need to see where the answer came from. I built a private workspace that searches uploaded files by keyword and meaning, then shows the passages behind each answer. Live answers require an AI provider to be configured.
+Each answer links back to the passages it came from. I built the document workspace and retrieval flow with Next.js, Supabase, and pgvector, combining keyword and vector search. Generating live answers requires a configured AI provider.
 
-[Code](https://github.com/araxis07/AI-Knowledge) · [Case study](https://araxis07.github.io/#case-study-ai) · Next.js, PostgreSQL, pgvector
+[Case study](https://araxis07.github.io/#case-study-ai) · [Source code](https://github.com/araxis07/AI-Knowledge)
 
-### Japan Travel
+**Also in my portfolio** · [Roam America](https://araxis07.github.io/#case-study-usa) · [Sakura Trails](https://araxis07.github.io/#case-study-sakura) · [Nexus Tech](https://araxis07.github.io/#case-study-nexus) · [Finance Dashboard](https://araxis07.github.io/#case-study-finance)
 
-I built a guide that takes a first-time visitor from choosing an airport transfer to planning a day in Japan. It covers all 47 prefectures in eight languages. Travellers can save a plan in their browser and download a copy to read offline.
-
-[Code](https://github.com/araxis07/Website-Japan) · [Case study](https://araxis07.github.io/#case-study-japan-travel) · Next.js, TypeScript, Leaflet
-
-**More work** · [Roam America](https://araxis07.github.io/#case-study-usa) · [Sakura Trails](https://araxis07.github.io/#case-study-sakura) · [Nexus Tech](https://araxis07.github.io/#case-study-nexus) · [Finance Dashboard](https://araxis07.github.io/#case-study-finance)
-
-## Experience
+## Background
 
 - **IT Support Intern, Suvarnabhumi Airport** · Dec 2024–Mar 2025. I helped troubleshoot computers, software, and network issues, and worked on an internal dashboard for the IT team.
 - **Teaching Assistant, Thai-Nichi Institute of Technology** · Jun 2021–Oct 2024. I supported programming and AI classes, answered students’ technical questions, and helped with project work.
@@ -40,7 +40,7 @@ B.Sc. in Information Technology, Thai-Nichi Institute of Technology · Second-Cl
 <details>
 <summary>Languages, study, and credentials</summary>
 
-Thai is my native language. I use English for work and study Japanese. My one-year Japanese language program is at Akamonkai in Tokyo (2026). JLPT N2 is a longer-term goal.
+Thai is my native language, and I use English for work. I study Japanese at Akamonkai in Tokyo (2026). JLPT N2 is a longer-term goal.
 
 - 2024 · Cybersecurity Foundation &amp; Professional, NCSA
 - 2024 · Innovative Application for Smart Life, hackathon training
@@ -49,7 +49,7 @@ Thai is my native language. I use English for work and study Japanese. My one-ye
 
 </details>
 
-## Technical skills
+## Toolkit
 
 - **Web** · Next.js, React, TypeScript, JavaScript, Tailwind CSS
 - **Backend and data** · Node.js, PostgreSQL, Supabase, SQL, Python, Ruby
@@ -67,7 +67,7 @@ Thai is my native language. I use English for work and study Japanese. My one-ye
 </details>
 
 <details>
-<summary>Project map and repository links</summary>
+<summary>Explore all seven projects by category</summary>
 
 <!-- PROJECT MAP START -->
 - **Web Products** · [Siam Luxe](https://github.com/araxis07/Siam-Luxe) · [AI Knowledge Base](https://github.com/araxis07/AI-Knowledge)
