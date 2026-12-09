@@ -1,99 +1,228 @@
-<img src="assets/sakura/spring.svg" width="100%" alt="Cherry blossoms above a lakeside footbridge and Mount Fuji.">
+<!--
+  ARAXIS07 // Developer Profile
+  Deep-space palette: #030712 · #7C3AED · #22D3EE · #F472B6
+-->
 
-# Pavornprat Mokarat
+<div align="center">
+  <img src="./assets/space-profile-banner.webp" width="100%" alt="Pavornprat Mokarat — Full-Stack Developer" />
 
-**Full-stack developer from Thailand.** I work with React, Node.js, and PostgreSQL. My projects include a guide to Japan, a restaurant reservation system, and a search tool for private documents.
+  <br />
 
-[Portfolio](https://araxis07.github.io/) · [Repositories](https://github.com/araxis07?tab=repositories) · [Resume](https://canva.link/j33ybwperioom0j) · [LinkedIn](https://www.linkedin.com/in/pavornprat/) · [Email](mailto:pavornprat.aa@gmail.com)
+  <p>
+    <strong>Full-Stack Developer · Creative Technologist · Data Explorer</strong>
+  </p>
 
-## Featured project · Japan Travel
+  <p>
+    From Thailand, building the next chapter of my journey in Tokyo.
+  </p>
 
-How do you take a day’s itinerary with you when you lose your connection? In Japan Travel, you can save stops and accommodation in your browser, then download the plan to read offline. The guide covers all 47 prefectures in eight languages.
+  <a href="mailto:pavornprat.aa@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Pavornprat" />
+  </a>
+  <a href="https://canva.link/j33ybwperioom0j">
+    <img src="https://img.shields.io/badge/RESUME-0891B2?style=for-the-badge&logo=readme&logoColor=white" alt="Pavornprat's resume" />
+  </a>
+  <a href="https://araxis07.github.io">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Visit Pavornprat's portfolio website" />
+  </a>
+  <a href="https://github.com/araxis07?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
+  </a>
+</div>
 
-<a href="https://araxis07.github.io/#case-study-japan-travel"><img src="assets/work/japan-travel-home.webp" width="600" alt="The Thai edition of Japan Travel with its introduction and a street photograph of Kyoto."></a>
+<br />
 
-[Case study](https://araxis07.github.io/#case-study-japan-travel) · [Source code](https://github.com/araxis07/Website-Japan) · Next.js, TypeScript, Leaflet
+<div align="center">
+  <img src="./assets/mission-status.svg" width="100%" alt="Mission status: Tokyo, Thailand, Full-Stack Developer, JLPT N2, Go, and Rust" />
+</div>
 
-## Selected work
+<br />
 
-### Siam Luxe
+<div align="center">
+  <img src="./assets/section-01-command-deck.svg" width="100%" alt="01 Command Deck — identity, background, and mission" />
+</div>
 
-I built the reservation flow for a multilingual Thai restaurant platform. Guests can compare dates and seating areas before booking. Staff manage reservations and orders in the same application.
+Hello, I'm **Pavornprat Mokarat** — a developer who enjoys transforming complex ideas into reliable, thoughtful digital products.
 
-[Reservation screen](https://github.com/araxis07/Siam-Luxe/blob/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/visual-smoke.spec.ts-snapshots/reservation-calendar-chromium-darwin.png) · [Case study](https://araxis07.github.io/#case-study-siam) · [Source code](https://github.com/araxis07/Siam-Luxe)
+I graduated from **Thai-Nichi Institute of Technology** with a B.Sc. in Information Technology and **Second-Class Honors**. My work spans frontend systems, backend APIs, dashboards, and data-rich interfaces, with a strong focus on clean architecture and maintainable code.
 
-### AI Knowledge Base
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📍 Current Coordinates</h3>
+      <p>
+        <strong>Based in:</strong> Tokyo, Japan<br />
+        <strong>From:</strong> Thailand<br />
+        <strong>Role:</strong> Full-Stack Developer<br />
+        <strong>Education:</strong> B.Sc. Information Technology
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 Active Mission</h3>
+      <p>
+        Building practical full-stack products, exploring <strong>Go</strong> and <strong>Rust</strong>, and strengthening my Japanese with a long-term goal of reaching <strong>JLPT N2</strong>.
+      </p>
+    </td>
+  </tr>
+</table>
 
-Each answer links back to the passages it came from. I built the document workspace and retrieval flow with Next.js, Supabase, and pgvector, combining keyword and vector search. Generating live answers requires a configured AI provider.
+> ✦ **Guiding principle:** Stay curious, understand the problem deeply, and build something that creates real value.
 
-[Case study](https://araxis07.github.io/#case-study-ai) · [Source code](https://github.com/araxis07/AI-Knowledge)
+<br />
 
-**Also in my portfolio** · [Roam America](https://araxis07.github.io/#case-study-usa) · [Sakura Trails](https://araxis07.github.io/#case-study-sakura) · [Nexus Tech](https://araxis07.github.io/#case-study-nexus) · [Finance Dashboard](https://araxis07.github.io/#case-study-finance)
+<div align="center">
+  <img src="./assets/section-02-technology.svg" width="100%" alt="02 Technology Constellation — frontend, backend, data, and platform" />
+</div>
 
-## Background
+<br />
 
-- **IT Support Intern, Suvarnabhumi Airport** · Dec 2024–Mar 2025. I helped troubleshoot computers, software, and network issues, and worked on an internal dashboard for the IT team.
-- **Teaching Assistant, Thai-Nichi Institute of Technology** · Jun 2021–Oct 2024. I supported programming and AI classes, answered students’ technical questions, and helped with project work.
+<div align="center">
+  <img src="./assets/core-systems.svg" width="100%" alt="Core systems: React, Next.js, TypeScript, Node.js, Python, PostgreSQL, Docker, and AWS" />
+</div>
 
-B.Sc. in Information Technology, Thai-Nichi Institute of Technology · Second-Class Honors · GPAX 3.45.
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ Frontend Systems</h3>
+      <p>
+        <code>React</code>
+        <code>Next.js</code>
+        <code>TypeScript</code>
+        <code>JavaScript</code>
+        <code>Vue</code>
+        <code>Angular</code>
+        <code>Tailwind CSS</code>
+        <code>Material UI</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛰 Backend Systems</h3>
+      <p>
+        <code>Node.js</code>
+        <code>Express</code>
+        <code>NestJS</code>
+        <code>FastAPI</code>
+        <code>Flask</code>
+        <code>REST APIs</code>
+        <code>Authentication</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪐 Data & Storage</h3>
+      <p>
+        <code>PostgreSQL</code>
+        <code>MySQL</code>
+        <code>SQLite</code>
+        <code>MongoDB</code>
+        <code>NumPy</code>
+        <code>TensorFlow</code>
+        <code>Data Visualization</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔭 Platform & Tools</h3>
+      <p>
+        <code>Git</code>
+        <code>GitHub Actions</code>
+        <code>Docker</code>
+        <code>AWS</code>
+        <code>Linux</code>
+        <code>Vercel</code>
+        <code>Postman</code>
+        <code>Figma</code>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>Languages, study, and credentials</summary>
-
-Thai is my native language, and I use English for work. I study Japanese at Akamonkai in Tokyo (2026). JLPT N2 is a longer-term goal.
-
-- 2024 · Cybersecurity Foundation &amp; Professional, NCSA
-- 2024 · Innovative Application for Smart Life, hackathon training
-- 2023 · Introduction to Artificial Intelligence, IBM / Coursera
-- 2022 · Kaizen Contest, final eight
-
+  <summary><strong>Additional languages and technologies</strong></summary>
+  <br />
+  <code>Python</code>
+  <code>Java</code>
+  <code>Go</code>
+  <code>Rust</code>
+  <code>C</code>
+  <code>C++</code>
+  <code>C#</code>
+  <code>Ruby</code>
+  <code>Flutter</code>
+  <code>Redux</code>
+  <code>Chart.js</code>
+  <code>Arduino</code>
+  <code>Unity</code>
 </details>
 
-## Toolkit
+<br />
 
-- **Web** · Next.js, React, TypeScript, JavaScript, Tailwind CSS
-- **Backend and data** · Node.js, PostgreSQL, Supabase, SQL, Python, Ruby
-- **Testing and delivery** · Playwright, Postman, Git / GitHub, GitHub Actions, CI/CD pipelines
-- **Currently learning** · Go and Rust
+<div align="center">
+  <img src="./assets/section-03-missions.svg" width="100%" alt="03 Selected Missions — featured projects, products, and experiments" />
+</div>
 
-<details>
-<summary>Other tools and technologies</summary>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>💰 <a href="https://github.com/araxis07/finance-dashboard">Finance Dashboard ↗</a></h3>
+      <p>A scalable fintech frontend for tracking transactions and visualizing financial insights.</p>
+      <p><code>Next.js</code> <code>Tailwind CSS</code> <code>Zustand</code> <code>Recharts</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌸 <a href="https://github.com/araxis07/Website-Japan">Japan Travel Guide ↗</a></h3>
+      <p>A responsive bilingual experience covering destinations across Japan's nine regions.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧍 <a href="https://github.com/araxis07/Sitcam-Project">Sitcam Project ↗</a></h3>
+      <p>A team-built posture coaching application that uses a computer camera to provide advice.</p>
+      <p><code>Computer Vision</code> <code>Web App</code> <code>Team Project</code></p>
+    </td>
+  </tr>
+</table>
 
-- Interfaces and charts · Material UI, Vue, Angular, Flutter, Redux, Chart.js, Recharts
-- APIs and databases · NestJS, Express, FastAPI, Flask, MySQL, SQLite, MongoDB
-- Languages and computing · Java, C, C++, C#, NumPy, TensorFlow
-- Development tools · Docker, Vite, Linux, AWS, Vercel, Figma, Arduino, Unity
+<p align="right">
+  <a href="https://github.com/araxis07?tab=repositories"><strong>Explore all missions →</strong></a>
+</p>
 
-</details>
+<br />
 
-<details>
-<summary>Explore all seven projects by category</summary>
+<div align="center">
+  <img src="./assets/section-04-current-orbit.svg" width="100%" alt="04 Current Orbit — building, learning, and exploring" />
+</div>
 
-<!-- PROJECT MAP START -->
-- **Web Products** · [Siam Luxe](https://github.com/araxis07/Siam-Luxe) · [AI Knowledge Base](https://github.com/araxis07/AI-Knowledge)
-- **Data Interfaces** · [Finance Dashboard](https://github.com/araxis07/finance-dashboard)
-- **Travel Experiences** · [Sakura Trails](https://github.com/araxis07/Japan-sakura-trails) · [Roam America](https://github.com/araxis07/usa-travel-planner) · [Japan Travel](https://github.com/araxis07/Website-Japan)
-- **Terminal Systems** · [Nexus Tech](https://github.com/araxis07/Nexus-Tech)
-<!-- PROJECT MAP END -->
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>🌐 BUILDING</strong><br /><br />
+      Full-stack products, internal tools, dashboards, and data-rich interfaces.
+    </td>
+    <td width="33%" valign="top">
+      <strong>⚙️ LEARNING</strong><br /><br />
+      Go, Rust, scalable APIs, cloud-native workflows, and Japanese.
+    </td>
+    <td width="33%" valign="top">
+      <strong>📈 EXPLORING</strong><br /><br />
+      Software engineering, data visualization, finance, and product design.
+    </td>
+  </tr>
+</table>
 
-Earlier work · [Sitcam Project](https://github.com/araxis07/Sitcam-Project)
+---
 
-</details>
-
-<details>
-<summary>GitHub activity and data sources</summary>
-
-<!-- ACTIVITY START -->
-Public snapshot · **2026-11-09**
-
-Owned repositories: 63 · Stars: 1 · Pull requests authored: 19 · Issues authored: 0
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work/languages-dark.svg">
-  <img src="assets/work/languages-light.svg" width="368" alt="Public repositories by primary language. JavaScript: 22, TypeScript: 14, HTML: 8, CSS: 6, Python: 5, Rust: 2, C: 1, C#: 1, Go: 1, Java: 1, PHP: 1, Ruby: 1">
-</picture>
-<!-- ACTIVITY END -->
-
-[Source data](https://github.com/araxis07/araxis07/blob/main/data/github-stats.json) · [Counting method](https://github.com/araxis07/araxis07/blob/main/docs/telemetry.md)
-
-</details>
+<div align="center">
+  <h3>「新しい経験を通して、自分の可能性を広げていきたい。」</h3>
+  <p><em>I want to expand my potential through new experiences.</em></p>
+  <br />
+  <a href="mailto:pavornprat.aa@gmail.com"><strong>Start a conversation</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://canva.link/j33ybwperioom0j"><strong>View resume</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://araxis07.github.io"><strong>Visit portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/araxis07?tab=repositories"><strong>Explore code</strong></a>
+  <br /><br />
+  <sub>ARAXIS07 // BUILDING BEYOND THE HORIZON</sub>
+</div>
