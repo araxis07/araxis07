@@ -395,7 +395,7 @@ Prefecture guide → Daily stops → Local itinerary → Offline HTML export
 
 ## 04 · Telemetry
 
-Public snapshot for 2026-12-31 · 63 repositories · 1 star · 631 indexed commits in 2026 · 19 PRs authored · 16 merged · 0 issues authored.
+Public snapshot for 2026-12-31 · 63 repositories · 1 star · 633 indexed commits in 2026 · 19 PRs authored · 16 merged · 0 issues authored.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/telemetry.svg" />
