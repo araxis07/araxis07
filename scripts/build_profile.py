@@ -292,7 +292,12 @@ def project_details(project):
     return '\n'.join(parts)
 
 def credentials_and_languages():
-    parts = ['<details>', '<summary><strong>Selected credentials, competitions &amp; languages</strong></summary>', '', '**Credentials & competitions**', '']
+    certificates = HIGHLIGHTS['course_certificates']
+    parts = ['<details>', '<summary><strong>Selected credentials, competitions &amp; languages</strong></summary>', '',
+             f"**{certificates['issuer']} · {certificates['issued']}**", '']
+    for course in certificates['courses']:
+        parts.append(f"- [{course['code']} · {course['name']}]({course['url']})")
+    parts += ['', '**Credentials & competitions**', '']
     parts += ['- '+item['year']+' — '+item['name'] for item in HIGHLIGHTS['credentials']]
     parts += ['', '**Languages**', '']
     parts += ['- **'+item['name']+':** '+item['level'] for item in HIGHLIGHTS['languages']]

@@ -4,7 +4,7 @@
     "commit": "4bc1677e2ac34fb337199bd5b0aa7856dfd3d608",
     "path": "index.html",
     "url": "https://github.com/araxis07/araxis07.github.io/blob/4bc1677e2ac34fb337199bd5b0aa7856dfd3d608/index.html",
-    "note": "Transferred from the existing portfolio at the owner’s request; this is not an independent verification of credentials or language proficiency."
+    "note": "The Saylor University courses and verification links come from the owner's certificates. Other highlights come from the linked portfolio."
   },
   "route": [
     {
@@ -42,6 +42,27 @@
       "level": "Intermediate · JLPT N2 goal"
     }
   ],
+  "course_certificates": {
+    "issuer": "Saylor University",
+    "issued": "Dec 2026",
+    "courses": [
+      {
+        "code": "BUS601",
+        "name": "Financial Management",
+        "url": "https://learn.saylor.org/admin/tool/certificate/index.php?code=8510809771PM"
+      },
+      {
+        "code": "BUS607",
+        "name": "Data-Driven Decision-Making",
+        "url": "https://learn.saylor.org/admin/tool/certificate/index.php?code=9713029992PM"
+      },
+      {
+        "code": "BUS610",
+        "name": "Advanced Business Intelligence and Analytics",
+        "url": "https://learn.saylor.org/admin/tool/certificate/index.php?code=9494767814PM"
+      }
+    ]
+  },
   "credentials": [
     {
       "year": "2024",

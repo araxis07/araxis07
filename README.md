@@ -338,6 +338,12 @@ The feature-rich local-first build is implemented and verified. Public hosting, 
 <details>
 <summary><strong>Selected credentials, competitions &amp; languages</strong></summary>
 
+**Saylor University · Dec 2026**
+
+- [BUS601 · Financial Management](https://learn.saylor.org/admin/tool/certificate/index.php?code=8510809771PM)
+- [BUS607 · Data-Driven Decision-Making](https://learn.saylor.org/admin/tool/certificate/index.php?code=9713029992PM)
+- [BUS610 · Advanced Business Intelligence and Analytics](https://learn.saylor.org/admin/tool/certificate/index.php?code=9494767814PM)
+
 **Credentials & competitions**
 
 - 2024 — Cybersecurity Foundation & Professional — NCSA
