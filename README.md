@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/header.svg" />
-  <img src="assets/index/light/desktop/header.svg" width="100%" alt="Pavornprat Mokarat — Aon / Full-Stack Developer / Thailand → Tokyo, Japan" />
+  <img src="assets/index/light/desktop/header.svg" width="100%" alt="Pavornprat Mokarat — Aon / Full-Stack Developer based in Thailand" />
 </picture>
 
 <br />
@@ -33,7 +33,7 @@ I build web products, backend workflows, and data-rich interfaces with Next.js, 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/whoami.svg" />
-  <img src="assets/index/light/desktop/whoami.svg" width="100%" alt="TNI Information Technology graduate with Second-Class Honors. Frontend, backend APIs and data interfaces. Learning Go, Rust and Japanese; JLPT N2 is a long-term goal." />
+  <img src="assets/index/light/desktop/whoami.svg" width="100%" alt="Developer based in Thailand. TNI Information Technology graduate with Second-Class Honors. Frontend, backend APIs and data interfaces. Learning Go, Rust and Japanese; JLPT N2 is a long-term goal." />
 </picture>
 
 <picture>
