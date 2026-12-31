@@ -1,9 +1,9 @@
 {
   "source": {
     "repository": "araxis07/araxis07.github.io",
-    "commit": "4bc1677e2ac34fb337199bd5b0aa7856dfd3d608",
+    "commit": "5a37cbeec4cd290f40308138cefb239b0406b981",
     "path": "index.html",
-    "url": "https://github.com/araxis07/araxis07.github.io/blob/4bc1677e2ac34fb337199bd5b0aa7856dfd3d608/index.html",
+    "url": "https://github.com/araxis07/araxis07.github.io/blob/5a37cbeec4cd290f40308138cefb239b0406b981/index.html",
     "note": "The Saylor University courses and verification links come from the owner's certificates. Other highlights come from the linked portfolio."
   },
   "route": [
@@ -83,7 +83,7 @@
   ],
   "projects": [
     {
-      "name": "Siam Luxe",
+      "name": "Siam Lux",
       "metrics": [
         {
           "label": "ROLE",
@@ -110,15 +110,40 @@
       "screenshots": [
         {
           "src": "https://raw.githubusercontent.com/araxis07/Siam-Luxe/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/visual-smoke.spec.ts-snapshots/reservation-calendar-chromium-darwin.png",
-          "alt": "Siam Luxe reservation calendar page",
+          "alt": "Siam Lux reservation calendar page",
           "caption": "Reservation calendar · automated visual test snapshot"
         },
         {
           "src": "https://raw.githubusercontent.com/araxis07/Siam-Luxe/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/visual-smoke.spec.ts-snapshots/gift-cards-chromium-darwin.png",
-          "alt": "Siam Luxe gift card page",
+          "alt": "Siam Lux gift card page",
           "caption": "Gift cards · automated visual test snapshot"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/siam-cart.webp",
+          "alt": "Siam Lux · Adding a dish to the cart · Thai interface",
+          "caption": "Adding a dish to the cart · Thai interface"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/siam-checkout.webp",
+          "alt": "Siam Lux · Guest checkout · no payment submitted",
+          "caption": "Guest checkout · no payment submitted"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/siam-admin.webp",
+          "alt": "Siam Lux · Operations dashboard · local empty-state fixture",
+          "caption": "Operations dashboard · local empty-state fixture"
         }
-      ]
+      ],
+      "evidence": {
+        "flow": [
+          "Menu & cart",
+          "Checkout",
+          "PostgreSQL",
+          "Admin workspace"
+        ],
+        "link": "https://github.com/araxis07/Siam-Luxe/blob/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/cart-checkout.spec.ts",
+        "label": "Read the checkout test"
+      }
     },
     {
       "name": "AI Knowledge Base",
@@ -145,7 +170,33 @@
       ],
       "status": "Core product flows are implemented. Live AI answers and semantic indexing require provider credentials; invitation and durable worker-queue workflows remain limited.",
       "repository": "https://github.com/araxis07/AI-Knowledge",
-      "screenshots": []
+      "screenshots": [
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/ai-up.webp",
+          "alt": "AI Knowledge Base · Document upload · local component preview",
+          "caption": "Document upload · local component preview"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/ai-search.webp",
+          "alt": "AI Knowledge Base · Hybrid result · sample document",
+          "caption": "Hybrid result · sample document"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/ai-answer.webp",
+          "alt": "AI Knowledge Base · Citation panel · sample answer, no model call",
+          "caption": "Citation panel · sample answer, no model call"
+        }
+      ],
+      "evidence": {
+        "flow": [
+          "Document upload",
+          "Text chunks",
+          "Hybrid search",
+          "Cited answer"
+        ],
+        "link": "https://github.com/araxis07/AI-Knowledge/blob/d047f2751dfd92613665a56e320acbdebf01986d/e2e/provider-grounded.spec.ts",
+        "label": "Read the conditional test"
+      }
     },
     {
       "name": "Nexus Tech",
@@ -172,7 +223,28 @@
       ],
       "status": "The local gameplay loop is complete at Stable Alpha. Human playtest sessions and final pacing validation are still required before Beta classification.",
       "repository": "https://github.com/araxis07/Nexus-Tech",
-      "screenshots": []
+      "screenshots": [
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/nexus-terminal.webp",
+          "alt": "Nexus Tech · VC Sprint · opening terminal output, seed 7",
+          "caption": "VC Sprint · opening terminal output, seed 7"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/nexus-board.webp",
+          "alt": "Nexus Tech · Founder Journey · local 2D visual audit",
+          "caption": "Founder Journey · local 2D visual audit"
+        }
+      ],
+      "evidence": {
+        "flow": [
+          "Player action",
+          "Turn simulation",
+          "SQLite save",
+          "CLI or 2D view"
+        ],
+        "link": "https://github.com/araxis07/Nexus-Tech/blob/f5ca9e28d3f67e2e7a16aaa826be2ab6e47c3cd5/tests/test_simulation.py",
+        "label": "Read the simulation tests"
+      }
     },
     {
       "name": "Finance Dashboard",
@@ -199,7 +271,33 @@
       ],
       "status": "This is intentionally a frontend-only MVP. Data is stored locally, while OCR parsing, database integration, and investment recommendations remain future work.",
       "repository": "https://github.com/araxis07/finance-dashboard",
-      "screenshots": []
+      "screenshots": [
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/finance.webp",
+          "alt": "Finance Dashboard · Dashboard · built-in sample data",
+          "caption": "Dashboard · built-in sample data"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/transactions.webp",
+          "alt": "Finance Dashboard · Transaction ledger · sample entries",
+          "caption": "Transaction ledger · sample entries"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/finance-upload.webp",
+          "alt": "Finance Dashboard · Upload workflow · simulated parsing",
+          "caption": "Upload workflow · simulated parsing"
+        }
+      ],
+      "evidence": {
+        "flow": [
+          "Transaction form",
+          "Zustand store",
+          "Browser storage",
+          "Charts & ledger"
+        ],
+        "link": "https://github.com/araxis07/finance-dashboard/blob/6d5e950e1f6eb767eefb4a82d367ceb2d51381bf/stores/use-finance-store.ts",
+        "label": "Inspect the state and migration code"
+      }
     },
     {
       "name": "Sakura Trails",
@@ -226,7 +324,28 @@
       ],
       "status": "The feature-rich local-first implementation is complete. A real public deployment URL, native-speaker proofreading, and remaining editorial verification are required before a production launch.",
       "repository": "https://github.com/araxis07/Japan-sakura-trails",
-      "screenshots": []
+      "screenshots": [
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/sakura-kyoto.webp",
+          "alt": "Sakura Trails · Kyoto · interactive Leaflet map, © OpenStreetMap contributors",
+          "caption": "Kyoto · interactive Leaflet map, © OpenStreetMap contributors"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/sakura-planner.webp",
+          "alt": "Sakura Trails · A two-stop sample itinerary in Kyoto",
+          "caption": "A two-stop sample itinerary in Kyoto"
+        }
+      ],
+      "evidence": {
+        "flow": [
+          "Regional guide",
+          "Selected places",
+          "Local itinerary",
+          "Backup or share"
+        ],
+        "link": "https://github.com/araxis07/Japan-sakura-trails/blob/4ef27d98fb47c360da07c7b60d62eef968be276f/tests/planning.spec.ts",
+        "label": "Read the planning tests"
+      }
     },
     {
       "name": "Roam America · USA Travel Planner",
@@ -255,16 +374,86 @@
       "repository": "https://github.com/araxis07/usa-travel-planner",
       "screenshots": [
         {
-          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/4bc1677e2ac34fb337199bd5b0aa7856dfd3d608/assets/roam-america-home.webp",
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-home.webp",
           "alt": "Roam America discovery homepage with Monument Valley hero and trip search controls",
           "caption": "Discovery homepage · captured from Roam America v3"
         },
         {
-          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/4bc1677e2ac34fb337199bd5b0aa7856dfd3d608/assets/roam-america-planner.webp",
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-planner.webp",
           "alt": "Roam America daily planner with California activities and route controls",
           "caption": "Daily itinerary workspace · captured from Roam America v3"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/roam-offline.webp",
+          "alt": "Roam America · USA Travel Planner · Offline storage controls · sample California trip",
+          "caption": "Offline storage controls · sample California trip"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/roam-cloud.webp",
+          "alt": "Roam America · USA Travel Planner · Optional account sign-in · local UI preview",
+          "caption": "Optional account sign-in · local UI preview"
         }
-      ]
+      ],
+      "evidence": {
+        "flow": [
+          "Static guides",
+          "Daily planner",
+          "Local trip",
+          "Optional cloud sync"
+        ],
+        "link": "https://github.com/araxis07/usa-travel-planner/blob/f437635ffe537487d9f0bbb421789c016ecb6324/tests/production/offline-fallback.spec.ts",
+        "label": "Read the offline tests"
+      }
+    },
+    {
+      "name": "Japan Travel",
+      "metrics": [
+        {
+          "label": "COVERAGE",
+          "value": "47 prefectures"
+        },
+        {
+          "label": "LANGUAGES",
+          "value": "Eight"
+        },
+        {
+          "label": "TRIPS",
+          "value": "Local storage and export"
+        }
+      ],
+      "role": "I built the travel guide and day planner for first-time visitors to Japan.",
+      "approach": "Next.js and TypeScript power multilingual guides, Leaflet maps and a local itinerary with HTML, calendar and JSON exports.",
+      "delivered": [
+        "First-visit advice and regional guides",
+        "Daily stops, accommodation, notes and budget estimates",
+        "Offline itineraries, calendar export and backup files"
+      ],
+      "status": "Runs locally. Personal itineraries stay in the browser unless exported.",
+      "repository": "https://github.com/araxis07/Website-Japan",
+      "screenshots": [
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/japan-travel-arrival.webp",
+          "alt": "Japan Travel · Arrival guide",
+          "caption": "Arrival guide"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/japan-travel-planner.webp",
+          "alt": "Japan Travel · Itinerary planner",
+          "caption": "Itinerary planner"
+        }
+      ],
+      "evidence": {
+        "flow": [
+          "Prefecture guide",
+          "Daily stops",
+          "Local itinerary",
+          "Offline HTML export"
+        ],
+        "link": "https://github.com/araxis07/Website-Japan/blob/bea9a53e70d3e4b42eecb9d4542c53958979cf24/tests/international.spec.ts",
+        "label": "Read the export tests"
+      }
     }
-  ]
+  ],
+  "portfolio_release": "https://github.com/araxis07/araxis07.github.io/tree/5a37cbeec4cd290f40308138cefb239b0406b981",
+  "preview_base": "https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/"
 }

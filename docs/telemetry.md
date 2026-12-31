@@ -1,30 +1,25 @@
-# Public GitHub telemetry
+# Public GitHub activity
 
-The profile displays a dated snapshot, rendered as self-hosted SVGs in both themes. It does not depend on an external badge or chart service.
+The README and [portfolio](https://araxis07.github.io/#telemetry) share a dated set of public GitHub metrics. The [full snapshot](../data/github-stats.json) includes the source URLs. The [small summary](../data/public-summary.json) feeds the portfolio. Its built-in dated figures remain visible if the fetch fails.
 
-## Scope and definitions
+## Counting rules
 
-- Repository inventory: current publicly visible repositories owned by `araxis07`, including archived repositories and forks. Private and deleted repositories are absent.
-- Primary languages: each repository contributes once under GitHub's `language` field. Shares use the full inventory as the denominator. Null language values appear as `Unclassified`. This measures repository shares, not code-byte shares or proficiency.
-- Repository creation: the current inventory grouped by the UTC year in `created_at`. This is not a historical inventory or a release/commit velocity measure.
-- Stars: sum of `stargazers_count` over the public inventory.
-- Public PRs and issues authored: GitHub issue-search totals for `author:araxis07 is:public`, separately filtered with `is:pr` and `is:issue`.
-- Featured projects: the six entries in the profile's project list.
-
-Source URLs, per-repository rows and the snapshot date are stored in [github-stats.json](../data/github-stats.json). The initial snapshot was collected through the connected GitHub tools; the refresh script uses the equivalent public REST data.
+- Count current public repositories owned by `araxis07`, including forks and archives. Group each once by its GitHub primary language. Unclassified repositories count toward the total. Shares measure repository counts and say nothing about proficiency or lines of code.
+- Group that same public set by the UTC year in `created_at`. Deleted or private repositories are excluded even for earlier years.
+- Sum the current star counts of the public set.
+- Count PRs and issues authored across public repositories using GitHub search. Count merged PRs as a subset of authored PRs.
+- Count indexed public commits by author date, from January 1 through the snapshot date. GitHub search and the profile contribution calendar use different definitions.
+- The seven featured projects are selected by hand. Their images and case studies are pinned to reviewed revisions.
 
 ## Refresh
 
-Run with Python 3.9 or later:
+The [GitHub Actions workflow](../.github/workflows/refresh-profile.yml) is scheduled for Mondays at 02:17 UTC (09:17 in Bangkok). It also supports manual runs. The job uses the repository token to fetch public data and commit only the regenerated files. Incomplete search results and duplicate repository IDs fail the job before publication.
+
+Run locally with Python 3.9 or later and system timezone data. The first command needs network access. The second reproduces the profile using the stored data alone.
 
 ```sh
-python scripts/refresh_github_stats.py
+python3 scripts/refresh_github_stats.py
+python3 scripts/build_profile.py
 ```
 
-The script retrieves the public repository inventory and public authored PR/issue totals, updates the snapshot date in Asia/Tokyo, and rebuilds the local README and SVGs. GitHub's unauthenticated API rate limits apply. The script does not push changes or install a scheduled workflow.
-
-To reproduce the images from the stored snapshot without network access:
-
-```sh
-python scripts/build_profile.py
-```
+The local commands do not push changes. Edit the generator and the source data before rebuilding the README. Keep [system-map.json](../data/system-map.json) synchronized with the portfolio when adding projects.

@@ -1,0 +1,60 @@
+{
+  "owner": "araxis07",
+  "snapshot_date": "2026-12-31",
+  "authored_public_pull_requests": 19,
+  "authored_public_issues": 0,
+  "merged_public_pull_requests": 16,
+  "public_commits_ytd": 631,
+  "total": 63,
+  "stars": 1,
+  "languages": [
+    [
+      "JavaScript",
+      22
+    ],
+    [
+      "TypeScript",
+      14
+    ],
+    [
+      "HTML",
+      8
+    ],
+    [
+      "CSS",
+      6
+    ],
+    [
+      "Python",
+      5
+    ],
+    [
+      "Rust",
+      2
+    ],
+    [
+      "C",
+      1
+    ],
+    [
+      "C#",
+      1
+    ],
+    [
+      "Go",
+      1
+    ],
+    [
+      "Java",
+      1
+    ],
+    [
+      "PHP",
+      1
+    ],
+    [
+      "Ruby",
+      1
+    ]
+  ]
+}

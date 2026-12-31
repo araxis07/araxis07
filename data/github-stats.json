@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "araxis07",
-  "snapshot_date": "2026-11-09",
+  "snapshot_date": "2026-12-31",
   "scope": "Current publicly visible repositories owned by araxis07, including archived and forked repositories. Authored public PR and issue counts span public GitHub repositories.",
   "repositories": [
     {
@@ -71,7 +71,7 @@
       "stars": 0,
       "forks": 0,
       "created_at": "2024-08-15T19:21:18Z",
-      "updated_at": "2026-11-08T20:13:33Z",
+      "updated_at": "2026-11-10T09:11:10Z",
       "default_branch": "main"
     },
     {
@@ -85,7 +85,7 @@
       "stars": 0,
       "forks": 0,
       "created_at": "2026-09-03T20:47:44Z",
-      "updated_at": "2026-11-08T20:14:06Z",
+      "updated_at": "2026-11-10T09:10:54Z",
       "default_branch": "main"
     },
     {
@@ -890,15 +890,20 @@
   "authored_public_pull_requests": 19,
   "authored_public_issues": 0,
   "sources": {
-    "repository_listing": "https://api.github.com/users/araxis07/repos?type=owner&per_page=100",
+    "repository_listing": "https://api.github.com/users/araxis07/repos?per_page=100",
     "repository_metadata": "https://api.github.com/repos/araxis07/{repository}",
-    "pull_requests": "https://api.github.com/search/issues?q=author%3Aaraxis07%20is%3Apr%20is%3Apublic&per_page=1",
-    "issues": "https://api.github.com/search/issues?q=author%3Aaraxis07%20is%3Aissue%20is%3Apublic&per_page=1"
+    "pull_requests": "https://api.github.com/search/issues?q=author%3Aaraxis07+is%3Apr+is%3Apublic&per_page=1",
+    "issues": "https://api.github.com/search/issues?q=author%3Aaraxis07+is%3Aissue+is%3Apublic&per_page=1",
+    "merged": "https://api.github.com/search/issues?q=author%3Aaraxis07+is%3Amerged+is%3Apr+is%3Apublic&per_page=1",
+    "commits": "https://api.github.com/search/commits?q=author%3Aaraxis07+author-date%3A2026-01-01..2026-12-31+is%3Apublic&per_page=1"
   },
   "methodology": {
     "language_distribution": "Count of repositories by GitHub's primary language; every repository contributes once. Percentages use the total number of current public repositories, including any Unclassified category. These are repository shares, not code-byte or proficiency percentages.",
     "creation_year": "Current public repositories grouped by their created_at year; not historical account inventory.",
     "stars": "Sum of stargazers_count across the current public repository set.",
-    "authored_counts": "GitHub public issue search totals for author:araxis07, separately filtered to pull requests and issues."
-  }
+    "authored_counts": "GitHub public issue search totals for author:araxis07, separately filtered to pull requests and issues.",
+    "commits": "Public commits attributed to araxis07 in GitHub commit search for this calendar year. This count differs from the contributions calendar."
+  },
+  "merged_public_pull_requests": 16,
+  "public_commits_ytd": 631
 }

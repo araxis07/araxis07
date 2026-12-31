@@ -17,59 +17,45 @@
 
 </div>
 
-**Pavornprat Mokarat (Aon) · Full-Stack Developer**
+## 01 · Whoami
 
-I build web products, backend workflows, and data-rich interfaces with Next.js, React, TypeScript, Node.js, PostgreSQL, and Supabase. B.Sc. Information Technology, Thai-Nichi Institute of Technology · Second-Class Honors · GPAX 3.45.
+**Pavornprat Mokarat (Aon)** · Full-stack developer based in Thailand.
 
-**Start with a case study:** [Siam Luxe — full-stack workflows](https://araxis07.github.io/#case-study-siam) · [AI Knowledge Base — document retrieval](https://araxis07.github.io/#case-study-ai) · [Roam America — travel planning](https://araxis07.github.io/#case-study-usa)
+I build tools for planning trips, managing orders and finding information in documents. My work spans frontend interfaces, backend APIs and data visualization.
 
-[Contact me](mailto:pavornprat.aa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pavornprat/)
+[Browse the world map](https://araxis07.github.io/?view=explore#system-map) · [Professional view and print](https://araxis07.github.io/?view=professional) · [Contact me](mailto:pavornprat.aa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pavornprat/)
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/s01.svg" />
-  <img src="assets/index/light/desktop/s01.svg" width="100%" alt="01 / whoami" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/whoami.svg" />
-  <img src="assets/index/light/desktop/whoami.svg" width="100%" alt="Developer based in Thailand. TNI Information Technology graduate with Second-Class Honors. Frontend, backend APIs and data interfaces. Learning Go, Rust and Japanese; JLPT N2 is a long-term goal." />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/s02.svg" />
-  <img src="assets/index/light/desktop/s02.svg" width="100%" alt="02 / system map" />
-</picture>
+## 02 · System map
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/ecosystem.svg" />
-  <img src="assets/index/light/desktop/ecosystem.svg" width="100%" alt="System Map: web products — Siam Luxe and AI Knowledge Base; data interfaces — Finance Dashboard; travel experiences — Sakura Trails and Roam America; terminal systems — Nexus Tech." />
+  <img src="assets/index/light/desktop/ecosystem.svg" width="100%" alt="Seven projects across web products, data interfaces, travel experiences and terminal systems. Each branch has a text link below." />
 </picture>
 
 <details>
 <summary><strong>Explore the project branches</strong></summary>
 
-- **Web Products:** [Siam Luxe](https://github.com/araxis07/Siam-Luxe) · [AI Knowledge Base](https://github.com/araxis07/AI-Knowledge)
+- **Web Products:** [Siam Lux](https://github.com/araxis07/Siam-Luxe) · [AI Knowledge Base](https://github.com/araxis07/AI-Knowledge)
 - **Data Interfaces:** [Finance Dashboard](https://github.com/araxis07/finance-dashboard)
-- **Travel Experiences:** [Sakura Trails](https://github.com/araxis07/Japan-sakura-trails) · [Roam America](https://github.com/araxis07/usa-travel-planner)
+- **Travel Experiences:** [Sakura Trails](https://github.com/araxis07/Japan-sakura-trails) · [Roam America](https://github.com/araxis07/usa-travel-planner) · [Japan Travel](https://github.com/araxis07/Website-Japan)
 - **Terminal Systems:** [Nexus Tech](https://github.com/araxis07/Nexus-Tech)
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/s03.svg" />
-  <img src="assets/index/light/desktop/s03.svg" width="100%" alt="03 / projects" />
-</picture>
+## 03 · Selected projects
 
-<a href="https://github.com/araxis07/Siam-Luxe">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/project-01.svg" />
-  <img src="assets/index/light/desktop/project-01.svg" width="100%" alt="Siam Luxe — Multilingual Thai dining platform with ordering, reservations, member accounts and admin workflows. Product foundation; live provider setup and deployment remain. Open repository." />
-</picture>
-</a>
+<p align="center"><a href="https://araxis07.github.io/#case-study-siam"><img alt="Siam Lux reservations" width="32%" src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/siam-reservations.webp"></a> <a href="https://araxis07.github.io/#case-study-ai"><img alt="AI Knowledge Base · sample citation" width="32%" src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/ai-answer.webp"></a> <a href="https://araxis07.github.io/#case-study-usa"><img alt="Roam America" width="32%" src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-home.webp"></a></p>
+
+Start with [Siam Lux checkout](https://araxis07.github.io/#case-study-siam), [AI Knowledge Base and sample citations](https://araxis07.github.io/#case-study-ai) or [Roam America offline planning](https://araxis07.github.io/#case-study-usa).
+
+### [Siam Lux](https://github.com/araxis07/Siam-Luxe)
+
+Multilingual Thai dining platform with ordering, reservations, member accounts and admin workflows. Live services and deployment require configuration.
+
+Next.js / TypeScript / Supabase / PostgreSQL · [Case study](https://araxis07.github.io/#case-study-siam)
 
 <details>
-<summary><strong>Siam Luxe · role, engineering &amp; evidence</strong></summary>
+<summary><strong>Siam Lux · role, engineering &amp; evidence</strong></summary>
 
 **My role**
 
@@ -93,22 +79,33 @@ ROLE: Independent full-stack developer · SCOPE: Customer + admin product · QUA
 
 The main product foundation is implemented. Live provider setup, deployment, and production operations remain before a public demo can be offered.
 
+**How it works**
+
+Menu & cart → Checkout → PostgreSQL → Admin workspace
+
+[Read the checkout test](https://github.com/araxis07/Siam-Luxe/blob/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/cart-checkout.spec.ts)
+
 **Interface screenshots**
 
-<p><img src="https://raw.githubusercontent.com/araxis07/Siam-Luxe/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/visual-smoke.spec.ts-snapshots/reservation-calendar-chromium-darwin.png" width="460" alt="Siam Luxe reservation calendar page" /><br /><sub>Reservation calendar · automated visual test snapshot</sub></p>
+<p><img src="https://raw.githubusercontent.com/araxis07/Siam-Luxe/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/visual-smoke.spec.ts-snapshots/reservation-calendar-chromium-darwin.png" width="460" alt="Siam Lux reservation calendar page" /><br /><sub>Reservation calendar · automated visual test snapshot</sub></p>
 
-<p><img src="https://raw.githubusercontent.com/araxis07/Siam-Luxe/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/visual-smoke.spec.ts-snapshots/gift-cards-chromium-darwin.png" width="460" alt="Siam Luxe gift card page" /><br /><sub>Gift cards · automated visual test snapshot</sub></p>
+<p><img src="https://raw.githubusercontent.com/araxis07/Siam-Luxe/6d3f1790f73f37b62c1a408d1541d3bc991419e1/tests/e2e/visual-smoke.spec.ts-snapshots/gift-cards-chromium-darwin.png" width="460" alt="Siam Lux gift card page" /><br /><sub>Gift cards · automated visual test snapshot</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/siam-cart.webp" width="460" alt="Siam Lux · Adding a dish to the cart · Thai interface" /><br /><sub>Adding a dish to the cart · Thai interface</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/siam-checkout.webp" width="460" alt="Siam Lux · Guest checkout · no payment submitted" /><br /><sub>Guest checkout · no payment submitted</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/siam-admin.webp" width="460" alt="Siam Lux · Operations dashboard · local empty-state fixture" /><br /><sub>Operations dashboard · local empty-state fixture</sub></p>
 
 [View source code](https://github.com/araxis07/Siam-Luxe) · [Read this case study](https://araxis07.github.io/#case-study-siam)
 
 </details>
 
-<a href="https://github.com/araxis07/AI-Knowledge">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/project-02.svg" />
-  <img src="assets/index/light/desktop/project-02.svg" width="100%" alt="AI Knowledge Base — Private document workspaces, hybrid search and grounded AI answers with visible source citations. Live AI flows require provider configuration. Open repository." />
-</picture>
-</a>
+### [AI Knowledge Base](https://github.com/araxis07/AI-Knowledge)
+
+Private document workspaces, hybrid search and grounded AI answers with visible source citations. Live AI flows require provider configuration.
+
+Next.js / Supabase / pgvector / Playwright · [Case study](https://araxis07.github.io/#case-study-ai)
 
 <details>
 <summary><strong>AI Knowledge Base · role, engineering &amp; evidence</strong></summary>
@@ -135,16 +132,29 @@ ARCHITECTURE: Modular monolith · ACCESS: Four workspace roles · RETRIEVAL: Vec
 
 Core product flows are implemented. Live AI answers and semantic indexing require provider credentials; invitation and durable worker-queue workflows remain limited.
 
+**How it works**
+
+Document upload → Text chunks → Hybrid search → Cited answer
+
+[Read the conditional test](https://github.com/araxis07/AI-Knowledge/blob/d047f2751dfd92613665a56e320acbdebf01986d/e2e/provider-grounded.spec.ts)
+
+**Interface screenshots**
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/ai-up.webp" width="460" alt="AI Knowledge Base · Document upload · local component preview" /><br /><sub>Document upload · local component preview</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/ai-search.webp" width="460" alt="AI Knowledge Base · Hybrid result · sample document" /><br /><sub>Hybrid result · sample document</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/ai-answer.webp" width="460" alt="AI Knowledge Base · Citation panel · sample answer, no model call" /><br /><sub>Citation panel · sample answer, no model call</sub></p>
+
 [View source code](https://github.com/araxis07/AI-Knowledge) · [Read this case study](https://araxis07.github.io/#case-study-ai)
 
 </details>
 
-<a href="https://github.com/araxis07/Nexus-Tech">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/project-03.svg" />
-  <img src="assets/index/light/desktop/project-03.svg" width="100%" alt="Nexus Tech — Offline business simulation with deterministic systems, company strategy, campaigns and SQLite saves. Stable Alpha; human playtesting and pacing validation remain. Open repository." />
-</picture>
-</a>
+### [Nexus Tech](https://github.com/araxis07/Nexus-Tech)
+
+Offline business simulation with deterministic systems, company strategy, campaigns and SQLite saves. Stable Alpha. Playtesting and pacing checks remain.
+
+Python / Rich / Typer / SQLite · [Case study](https://araxis07.github.io/#case-study-nexus)
 
 <details>
 <summary><strong>Nexus Tech · role, engineering &amp; evidence</strong></summary>
@@ -171,16 +181,27 @@ STATUS: Stable Alpha · CONTENT: Six featured campaigns · CATALOG: 50 scenarios
 
 The local gameplay loop is complete at Stable Alpha. Human playtest sessions and final pacing validation are still required before Beta classification.
 
+**How it works**
+
+Player action → Turn simulation → SQLite save → CLI or 2D view
+
+[Read the simulation tests](https://github.com/araxis07/Nexus-Tech/blob/f5ca9e28d3f67e2e7a16aaa826be2ab6e47c3cd5/tests/test_simulation.py)
+
+**Interface screenshots**
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/nexus-terminal.webp" width="460" alt="Nexus Tech · VC Sprint · opening terminal output, seed 7" /><br /><sub>VC Sprint · opening terminal output, seed 7</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/nexus-board.webp" width="460" alt="Nexus Tech · Founder Journey · local 2D visual audit" /><br /><sub>Founder Journey · local 2D visual audit</sub></p>
+
 [View source code](https://github.com/araxis07/Nexus-Tech) · [Read this case study](https://araxis07.github.io/#case-study-nexus)
 
 </details>
 
-<a href="https://github.com/araxis07/finance-dashboard">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/project-04.svg" />
-  <img src="assets/index/light/desktop/project-04.svg" width="100%" alt="Finance Dashboard — Income, expense and transaction views with category charts, file upload UI and local persistence. Frontend MVP; parsing is mocked and data stays local. Open repository." />
-</picture>
-</a>
+### [Finance Dashboard](https://github.com/araxis07/finance-dashboard)
+
+Income, expense and transaction views with category charts, file upload UI and local persistence. Frontend MVP with simulated file parsing and local storage.
+
+Next.js / Tailwind CSS / Zustand / Recharts · [Case study](https://araxis07.github.io/#case-study-finance)
 
 <details>
 <summary><strong>Finance Dashboard · role, engineering &amp; evidence</strong></summary>
@@ -207,16 +228,29 @@ SCOPE: Frontend MVP · STATE: Zustand + local storage · VISUALS: Responsive cha
 
 This is intentionally a frontend-only MVP. Data is stored locally, while OCR parsing, database integration, and investment recommendations remain future work.
 
+**How it works**
+
+Transaction form → Zustand store → Browser storage → Charts & ledger
+
+[Inspect the state and migration code](https://github.com/araxis07/finance-dashboard/blob/6d5e950e1f6eb767eefb4a82d367ceb2d51381bf/stores/use-finance-store.ts)
+
+**Interface screenshots**
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/finance.webp" width="460" alt="Finance Dashboard · Dashboard · built-in sample data" /><br /><sub>Dashboard · built-in sample data</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/transactions.webp" width="460" alt="Finance Dashboard · Transaction ledger · sample entries" /><br /><sub>Transaction ledger · sample entries</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/finance-upload.webp" width="460" alt="Finance Dashboard · Upload workflow · simulated parsing" /><br /><sub>Upload workflow · simulated parsing</sub></p>
+
 [View source code](https://github.com/araxis07/finance-dashboard) · [Read this case study](https://araxis07.github.io/#case-study-finance)
 
 </details>
 
-<a href="https://github.com/araxis07/Japan-sakura-trails">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/project-05.svg" />
-  <img src="assets/index/light/desktop/project-05.svg" width="100%" alt="Sakura Trails — Japan travel guide with 93 destinations, four languages, a seasonal 3D landscape and local trip planning. Local-first guide and planner; no booking service. Open repository." />
-</picture>
-</a>
+### [Sakura Trails](https://github.com/araxis07/Japan-sakura-trails)
+
+Japan travel guide with 93 destinations, four languages, a seasonal 3D landscape and local trip planning. Trip plans stay in the browser. Bookings are out of scope.
+
+React / TypeScript / Three.js / Leaflet · [Case study](https://araxis07.github.io/#case-study-sakura)
 
 <details>
 <summary><strong>Sakura Trails · role, engineering &amp; evidence</strong></summary>
@@ -243,16 +277,27 @@ CONTENT: 93 destinations · LOCALIZATION: Four languages · DELIVERY: 436 preren
 
 The feature-rich local-first implementation is complete. A real public deployment URL, native-speaker proofreading, and remaining editorial verification are required before a production launch.
 
+**How it works**
+
+Regional guide → Selected places → Local itinerary → Backup or share
+
+[Read the planning tests](https://github.com/araxis07/Japan-sakura-trails/blob/4ef27d98fb47c360da07c7b60d62eef968be276f/tests/planning.spec.ts)
+
+**Interface screenshots**
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/sakura-kyoto.webp" width="460" alt="Sakura Trails · Kyoto · interactive Leaflet map, © OpenStreetMap contributors" /><br /><sub>Kyoto · interactive Leaflet map, © OpenStreetMap contributors</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/sakura-planner.webp" width="460" alt="Sakura Trails · A two-stop sample itinerary in Kyoto" /><br /><sub>A two-stop sample itinerary in Kyoto</sub></p>
+
 [View source code](https://github.com/araxis07/Japan-sakura-trails) · [Read this case study](https://araxis07.github.io/#case-study-sakura)
 
 </details>
 
-<a href="https://github.com/araxis07/usa-travel-planner">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/project-06.svg" />
-  <img src="assets/index/light/desktop/project-06.svg" width="100%" alt="Roam America — Explore all 50 U.S. states in five languages with daily itineraries, offline guides and local trip planning. Local planning needs no account; cloud services are optional. Open repository." />
-</picture>
-</a>
+### [Roam America](https://github.com/araxis07/usa-travel-planner)
+
+Explore all 50 U.S. states in five languages with daily itineraries, offline guides and local trip planning. Local planning works without an account. Cloud services are optional.
+
+React / TypeScript / Vite / optional Supabase · [Case study](https://araxis07.github.io/#case-study-usa)
 
 <details>
 <summary><strong>Roam America · USA Travel Planner · role, engineering &amp; evidence</strong></summary>
@@ -279,61 +324,108 @@ CONTENT: 50 states · 150 places · LOCALIZATION: Five languages · DELIVERY: 1,
 
 The feature-rich local-first build is implemented and verified. Public hosting, production environment configuration, and activation of the optional Supabase account services remain before launch.
 
+**How it works**
+
+Static guides → Daily planner → Local trip → Optional cloud sync
+
+[Read the offline tests](https://github.com/araxis07/usa-travel-planner/blob/f437635ffe537487d9f0bbb421789c016ecb6324/tests/production/offline-fallback.spec.ts)
+
 **Interface screenshots**
 
-<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/4bc1677e2ac34fb337199bd5b0aa7856dfd3d608/assets/roam-america-home.webp" width="460" alt="Roam America discovery homepage with Monument Valley hero and trip search controls" /><br /><sub>Discovery homepage · captured from Roam America v3</sub></p>
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-home.webp" width="460" alt="Roam America discovery homepage with Monument Valley hero and trip search controls" /><br /><sub>Discovery homepage · captured from Roam America v3</sub></p>
 
-<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/4bc1677e2ac34fb337199bd5b0aa7856dfd3d608/assets/roam-america-planner.webp" width="460" alt="Roam America daily planner with California activities and route controls" /><br /><sub>Daily itinerary workspace · captured from Roam America v3</sub></p>
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-planner.webp" width="460" alt="Roam America daily planner with California activities and route controls" /><br /><sub>Daily itinerary workspace · captured from Roam America v3</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/roam-offline.webp" width="460" alt="Roam America · USA Travel Planner · Offline storage controls · sample California trip" /><br /><sub>Offline storage controls · sample California trip</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/roam-cloud.webp" width="460" alt="Roam America · USA Travel Planner · Optional account sign-in · local UI preview" /><br /><sub>Optional account sign-in · local UI preview</sub></p>
 
 [View source code](https://github.com/araxis07/usa-travel-planner) · [Read this case study](https://araxis07.github.io/#case-study-usa)
 
 </details>
 
-<p align="right"><a href="https://araxis07.github.io"><strong>View case studies on my portfolio →</strong></a></p>
+### [Japan Travel](https://github.com/araxis07/Website-Japan)
+
+A first-visit guide to all 47 prefectures, with eight languages, street maps and daily plans. Itineraries are local and can be exported for offline use.
+
+Next.js / TypeScript / Leaflet / Three.js · [Case study](https://araxis07.github.io/#case-study-japan-travel)
 
 <details>
-<summary><strong>More projects from my previous profile</strong></summary>
+<summary><strong>Japan Travel · role, engineering &amp; evidence</strong></summary>
 
-- [Japan Travel Guide](https://github.com/araxis07/Website-Japan)
-- [Sitcam Project](https://github.com/araxis07/Sitcam-Project)
+**My role**
+
+I built the travel guide and day planner for first-time visitors to Japan.
+
+**Engineering**
+
+Next.js and TypeScript power multilingual guides, Leaflet maps and a local itinerary with HTML, calendar and JSON exports.
+
+**Scope**
+
+COVERAGE: 47 prefectures · LANGUAGES: Eight · TRIPS: Local storage and export
+
+**Delivered**
+
+- First-visit advice and regional guides
+- Daily stops, accommodation, notes and budget estimates
+- Offline itineraries, calendar export and backup files
+
+**Current status**
+
+Runs locally. Personal itineraries stay in the browser unless exported.
+
+**How it works**
+
+Prefecture guide → Daily stops → Local itinerary → Offline HTML export
+
+[Read the export tests](https://github.com/araxis07/Website-Japan/blob/bea9a53e70d3e4b42eecb9d4542c53958979cf24/tests/international.spec.ts)
+
+**Interface screenshots**
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/japan-travel-arrival.webp" width="460" alt="Japan Travel · Arrival guide" /><br /><sub>Arrival guide</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/japan-travel-planner.webp" width="460" alt="Japan Travel · Itinerary planner" /><br /><sub>Itinerary planner</sub></p>
+
+[View source code](https://github.com/araxis07/Website-Japan) · [Read this case study](https://araxis07.github.io/#case-study-japan-travel)
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/s04.svg" />
-  <img src="assets/index/light/desktop/s04.svg" width="100%" alt="04 / telemetry" />
-</picture>
+[More work on GitHub](https://github.com/araxis07?tab=repositories) · [Sitcam Project](https://github.com/araxis07/Sitcam-Project)
+
+## 04 · Telemetry
+
+Public snapshot for 2026-12-31 · 63 repositories · 1 star · 631 indexed commits in 2026 · 19 PRs authored · 16 merged · 0 issues authored.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/telemetry.svg" />
-  <img src="assets/index/light/desktop/telemetry.svg" width="100%" alt="Public GitHub snapshot 2026-11-09: primary language distribution by repository count and public repositories grouped by creation year." />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/github-stats.svg" />
-  <img src="assets/index/light/desktop/github-stats.svg" width="100%" alt="Public GitHub statistics: repository count, primary languages, featured projects, repository stars, authored public pull requests and authored public issues." />
+  <img src="assets/index/light/desktop/telemetry.svg" width="100%" alt="Repository languages and creation years. Exact values and counting rules follow." />
 </picture>
 
 <details>
-<summary><strong>Data sources and counting definitions</strong></summary>
+<summary>Languages, counts and source data</summary>
 
-- [Public GitHub snapshot and source URLs](data/github-stats.json)
-- Language shares count each current public repository once, using GitHub's primary-language label.
-- Creation-year bars group the current public repositories by their creation date.
-- Stars cover owned public repositories; authored PR and issue totals cover public GitHub repositories.
-- [How to refresh the snapshot](docs/telemetry.md)
+JavaScript 22 · TypeScript 14 · HTML 8 · CSS 6 · Python 5 · Rust 2 · Ruby 1 · Java 1 · C# 1 · PHP 1 · C 1 · Go 1
+
+Each repository counts once under its primary language. The chart groups the current public repositories by creation year. Commit counts reflect public search results and may differ from the contribution calendar.
+
+[Snapshot](data/github-stats.json) · [Method and schedule](docs/telemetry.md)
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/s05.svg" />
-  <img src="assets/index/light/desktop/s05.svg" width="100%" alt="05 / the route" />
-</picture>
+## 05 · The route
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/route.svg" />
-  <img src="assets/index/light/desktop/route.svg" width="100%" alt="TNI B.Sc. Information Technology 2021–2025, GPAX 3.45, Second-Class Honors. Teaching Assistant June 2021–October 2024. Four-month IT Support internship at Suvarnabhumi Airport December 2024–March 2025. Akamonkai Japanese Language School, Tokyo, January–December 2026; JLPT N2 is a learning goal." />
-</picture>
+**Thai-Nichi Institute of Technology** · 2021–2025  
+B.Sc. Information Technology / GPAX 3.45 / Second-Class Honors.
+
+**Teaching Assistant / TNI** · Jun 2021–Oct 2024  
+Supported programming and AI learning activities, student projects, technical questions and classroom demonstrations.
+
+**IT Support Intern / Suvarnabhumi Airport** · Dec 2024–Mar 2025  
+Four months of computer, software and network troubleshooting, operational support and an internal data-visualization dashboard.
+
+**Akamonkai Japanese Language School, Tokyo** · Jan–Dec 2026  
+One-year Japanese language program. JLPT N2 remains a learning goal.
 
 <details>
 <summary><strong>Selected credentials, competitions &amp; languages</strong></summary>
@@ -359,29 +451,27 @@ The feature-rich local-first build is implemented and verified. Public hosting, 
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/s06.svg" />
-  <img src="assets/index/light/desktop/s06.svg" width="100%" alt="06 / stack" />
-</picture>
+### Beyond engineering
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/index/dark/desktop/stack.svg" />
-  <img src="assets/index/light/desktop/stack.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, Go, Rust, Ruby, SQL. Frontend: Next.js, React, Tailwind CSS and Material UI. Backend: Node.js, NestJS and Express. Data: PostgreSQL, Supabase, MySQL, SQLite and pgvector. Testing: Playwright and Postman. Delivery: Git, GitHub, GitHub Actions, CI/CD pipelines, Docker and Vite." />
-</picture>
+I study finance, economics and business analytics. I explore those interests through the transaction charts in [Finance Dashboard](https://araxis07.github.io/#case-study-finance) and business decisions in [Nexus Tech](https://araxis07.github.io/#case-study-nexus).
 
-**Core:** Next.js · React · TypeScript · JavaScript · Node.js · Tailwind CSS · PostgreSQL · Supabase
+[Selected courses in finance and analytics](https://araxis07.github.io/#credentials) · BUS601, BUS607 and BUS610
 
-**Supporting tools & languages:** Python · Ruby · SQL · Git / GitHub · Playwright · Postman · GitHub Actions · CI/CD pipelines
+## 06 · Stack
 
-**Ongoing learning:** Go · Rust. The project details above show the technologies used in each build.
+**Frontend** · Next.js · React · TypeScript · JavaScript · Tailwind CSS · Material UI
+
+**Backend and data** · Node.js · NestJS · Express · PostgreSQL · Supabase · MySQL · SQLite · pgvector · SQL
+
+**Tools and languages** · Python · Ruby · Git / GitHub · Playwright · Postman · GitHub Actions · CI/CD pipelines · Docker · Vite
+
+**Ongoing learning** · Go · Rust. Japanese is also part of my ongoing studies, with JLPT N2 as a long-term goal.
 
 <details>
 <summary><strong>Additional technologies</strong></summary>
 <br />
 
 `Python` `Java` `C` `C++` `C#` `Ruby` `Vue` `Angular` `Flutter` `Redux` `Chart.js` `FastAPI` `Flask` `MongoDB` `NumPy` `TensorFlow` `AWS` `Linux` `Vercel` `Figma` `Arduino` `Unity`
-
-Go and Rust are part of my ongoing learning.
 
 </details>
 

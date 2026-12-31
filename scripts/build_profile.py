@@ -21,10 +21,10 @@ HIGHLIGHTS = json.loads((ROOT / 'data' / 'portfolio-highlights.json').read_text(
 SYSTEM_MAP = json.loads((ROOT / 'data' / 'system-map.json').read_text())
 
 PROJECTS = [
-    ('Siam Luxe', 'Siam-Luxe', 'FULL-STACK COMMERCE',
+    ('Siam Lux', 'Siam-Luxe', 'FULL-STACK COMMERCE',
      'Multilingual Thai dining platform with ordering, reservations, member accounts and admin workflows.',
      'Next.js / TypeScript / Supabase / PostgreSQL',
-     'Product foundation; live provider setup and deployment remain.'),
+     'Live services and deployment require configuration.'),
     ('AI Knowledge Base', 'AI-Knowledge', 'DOCUMENT INTELLIGENCE',
      'Private document workspaces, hybrid search and grounded AI answers with visible source citations.',
      'Next.js / Supabase / pgvector / Playwright',
@@ -32,19 +32,23 @@ PROJECTS = [
     ('Nexus Tech', 'Nexus-Tech', 'TERMINAL SIMULATION',
      'Offline business simulation with deterministic systems, company strategy, campaigns and SQLite saves.',
      'Python / Rich / Typer / SQLite',
-     'Stable Alpha; human playtesting and pacing validation remain.'),
+     'Stable Alpha. Playtesting and pacing checks remain.'),
     ('Finance Dashboard', 'finance-dashboard', 'FINTECH FRONTEND',
      'Income, expense and transaction views with category charts, file upload UI and local persistence.',
      'Next.js / Tailwind CSS / Zustand / Recharts',
-     'Frontend MVP; parsing is mocked and data stays local.'),
+     'Frontend MVP with simulated file parsing and local storage.'),
     ('Sakura Trails', 'Japan-sakura-trails', 'JAPAN TRAVEL',
      'Japan travel guide with 93 destinations, four languages, a seasonal 3D landscape and local trip planning.',
      'React / TypeScript / Three.js / Leaflet',
-     'Local-first guide and planner; no booking service.'),
+     'Trip plans stay in the browser. Bookings are out of scope.'),
     ('Roam America', 'usa-travel-planner', 'USA TRAVEL',
      'Explore all 50 U.S. states in five languages with daily itineraries, offline guides and local trip planning.',
      'React / TypeScript / Vite / optional Supabase',
-     'Local planning needs no account; cloud services are optional.'),
+     'Local planning works without an account. Cloud services are optional.'),
+    ('Japan Travel', 'Website-Japan', 'JAPAN TRAVEL',
+     'A first-visit guide to all 47 prefectures, with eight languages, street maps and daily plans.',
+     'Next.js / TypeScript / Leaflet / Three.js',
+     'Itineraries are local and can be exported for offline use.'),
 ]
 
 PALETTES = {
@@ -85,6 +89,40 @@ def svg(name, width, height, body, theme, mobile, label):
     target.parent.mkdir(parents=True,exist_ok=True)
     target.write_text(doc)
 
+def pixel_island(mobile):
+    """A miniature floating pine grove, drawn on the profile's own color grid."""
+    x,y,k = (326,133,2.55) if mobile else (823,145,3.5)
+    layers=[f'<g transform="translate({x} {y}) scale({k})" shape-rendering="crispEdges">']
+    def rect(x,y,w,h,key,alpha=1):
+        layers.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="var(--{key})" opacity="{alpha}"/>')
+    for x,y in [(-32,-15), (-21,-20), (29,-18), (35,-3), (21,14), (-28,10), (8,-24)]:
+        layers.append('<g class="breathe">')
+        rect(x-1,y,3,1,'accent')
+        rect(x,y-1,1,3,'cyan')
+        layers.append('</g>')
+    for i in range(15):
+        r=24-i*2 if i<9 else 7-(i-9)
+        rect(-r,i,r,1,'accent',.8 if i%4==0 else .55)
+        rect(0,i,r,1,'accent',.32)
+    for i in range(-6,7):
+        r=24-abs(i)*3
+        rect(-r,i,r*2,1,'cyan',.84)
+    for i in range(5):
+        rect(-16+i*3,i+1,3,1,'ink')
+    for px,py,h,key in [(-13,0,3,'accent'),(11,-1,5,'pink'),(-1,-1,6,'cyan')]:
+        rect(px-1,py-5,2,6,'rule')
+        for band in range(3):
+            for i in range(h):
+                r=i+band
+                yy=py-h*2-7+band*4+i
+                rect(px-r,yy,r+1,1,key)
+                rect(px+1,yy,r,1,'rule')
+                rect(px+1,yy,r,1,key,.55)
+                if i==0:rect(px-r,yy,1,1,'ink')
+    rect(-22,13,3,2,'pink')
+    rect(30,6,2,2,'cyan')
+    return ''.join(layers)+'</g>'
+
 def build(theme, mobile):
     w=440 if mobile else 1000
     left=22 if mobile else 48
@@ -97,22 +135,23 @@ def build(theme, mobile):
         body+=t(left,150,'AON / FULL-STACK DEVELOPER',13,'accent')
         body+=t(left,176,'BASED IN THAILAND',12,'muted')
         body+=rule(195)
-        body+=t(left,222,'Interfaces. APIs. Data. Ideas.',14)
-        body+=t(left,245,'Built with curiosity and intent.',13,'muted')
+        body+=t(left,222,'Web apps, APIs and data tools.',14)
+        body+=t(left,245,'From checkout to travel plans.',13,'muted')
         body+=f'<rect x="{right-9}" y="232" width="7" height="14" fill="var(--cyan)" class="cursor"/>'
         height=264
     else:
         body+=t(right,30,'BASED IN THAILAND',11,'muted','text-anchor="end" letter-spacing="1.2"')
         body+=t(left,103,'Pavornprat Mokarat',42,extra='letter-spacing="-1"')
         body+=t(left,135,'AON / FULL-STACK DEVELOPER',16,'accent','letter-spacing=".8"')
-        body+=t(left,175,'Interfaces. APIs. Data. Ideas.',15)
-        body+=t(left,201,'Building thoughtful digital products with curiosity and intent.',14,'muted')
+        body+=t(left,175,'Web apps, APIs and data tools.',15)
+        body+=t(left,201,'From restaurant checkout to offline travel planning.',14,'muted')
         body+=rule(225)
         body+=t(left,251,'WEB SYSTEMS',11,'accent','letter-spacing="1.6"')
         body+=t(300,251,'DATA & VISUALIZATION',11,'cyan','letter-spacing="1.6"')
         body+=t(644,251,'CREATIVE ENGINEERING',11,'pink','letter-spacing="1.6"')
         body+=f'<rect x="{right-9}" y="238" width="7" height="15" fill="var(--cyan)" class="cursor"/>'
         height=270
+    body+=pixel_island(mobile)
     save('header',height,body,'Pavornprat Mokarat / Aon / Full-Stack Developer based in Thailand')
 
     for n,title,path in [(1,'WHOAMI','identity'),(2,'SYSTEM MAP','work'),(3,'PROJECTS','selected'),(4,'TELEMETRY','activity'),(5,'THE ROUTE','journey'),(6,'STACK','tools')]:
@@ -134,7 +173,7 @@ def build(theme, mobile):
     s,y=wrap(left,y,'LONG-TERM LANGUAGE GOAL / JLPT N2.',width,14,'muted',23);body+=s
     save('whoami',y+12,body,'About Aon: developer based in Thailand. TNI Information Technology graduate with Second-Class Honors; building web products, learning Go, Rust and Japanese, with JLPT N2 as a long-term goal')
 
-    # A rooted portfolio-category tree with six independent project leaves.
+    # A rooted portfolio-category tree with seven independent project leaves.
     target = ASSETS/theme/('mobile' if mobile else 'desktop')/'ecosystem.svg'
     target.parent.mkdir(parents=True,exist_ok=True)
     target.write_text(render_system_map(SYSTEM_MAP, theme, mobile))
@@ -149,8 +188,8 @@ def build(theme, mobile):
         body+=rule(y+1)
         save(f'project-{i:02}',y+12,body,f'{name}. {description} Stack: {stack}. Status: {status}')
 
-    # Counts describe the six cards above; no invented velocity, scores or activity.
-    stats=[('06','FEATURED PROJECTS','Documented in this profile.'),('02','TRAVEL EXPERIENCES','Japan and the United States.'),('01','TERMINAL SIMULATION','Nexus Tech / Stable Alpha.')]
+    # Counts describe the seven cards above; no invented velocity, scores or activity.
+    stats=[('07','FEATURED PROJECTS','Documented in this profile.'),('03','TRAVEL EXPERIENCES','Japan and the United States.'),('01','TERMINAL SIMULATION','Nexus Tech / Stable Alpha.')]
     body=t(left,25,'PORTFOLIO AT A GLANCE',12,'muted','letter-spacing="2"')+rule(43)
     for i,(value,label,caption) in enumerate(stats):
         x=left if mobile else left+i*312;y=75+i*90 if mobile else 84
@@ -159,7 +198,7 @@ def build(theme, mobile):
         else:body+=t(x,y+50,caption,12,'muted')
     height=345 if mobile else 177
     body+=rule(height-33)+t(left,height-12,'SCOPE COUNTS / NOT LIVE GITHUB STATISTICS',9 if mobile else 11,'muted','letter-spacing=".4"')
-    save('signals',height,body,'Portfolio scope: six featured projects, two travel experiences and one terminal simulation. These are scope counts, not live GitHub activity statistics.')
+    save('signals',height,body,'Portfolio scope: seven featured projects, three travel experiences and one terminal simulation. These are scope counts, not live GitHub activity statistics.')
 
     body='';y=31
     for entry in HIGHLIGHTS['route']:
@@ -281,6 +320,9 @@ def project_details(project):
         '\n'.join('- '+item for item in project['delivered']), '',
         '**Current status**', '', project['status'], '',
     ]
+    evidence = project['evidence']
+    parts += ['**How it works**', '', ' → '.join(evidence['flow']), '',
+              f"[{evidence['label']}]({evidence['link']})", '']
     if project['screenshots']:
         parts += ['**Interface screenshots**', '']
         for shot in project['screenshots']:
@@ -321,46 +363,60 @@ def readme():
         (badge_dir/f'{label.lower()}.svg').write_text(f'''<svg xmlns="http://www.w3.org/2000/svg" width="138" height="34" viewBox="0 0 138 34" role="img" aria-label="{label.title()}"><title>{label.title()}</title><rect x=".5" y=".5" width="137" height="33" rx="3" fill="#141525" stroke="#{color}"/><path d="M1 7V27" stroke="#{color}" stroke-width="2"/><text x="69" y="21.5" fill="#f1efff" text-anchor="middle" font-family="Consolas,monospace" font-size="11" letter-spacing="1.1">{label}</text></svg>\n''')
     # Keep anchors in one HTML block so GitHub lays them out side by side.
     parts += ['\n'.join(f'<a href="{url}"><img src="assets/index/buttons/{label.lower()}.svg" width="138" height="34" alt="{label.title()}" /></a>' for label,url,color in buttons)]
-    parts+=['</div>', '''**Pavornprat Mokarat (Aon) · Full-Stack Developer**
-
-I build web products, backend workflows, and data-rich interfaces with Next.js, React, TypeScript, Node.js, PostgreSQL, and Supabase. B.Sc. Information Technology, Thai-Nichi Institute of Technology · Second-Class Honors · GPAX 3.45.
-
-**Start with a case study:** [Siam Luxe — full-stack workflows](https://araxis07.github.io/#case-study-siam) · [AI Knowledge Base — document retrieval](https://araxis07.github.io/#case-study-ai) · [Roam America — travel planning](https://araxis07.github.io/#case-study-usa)
-
-[Contact me](mailto:pavornprat.aa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pavornprat/)
-''',picture('s01','01 / whoami'),picture('whoami','Developer based in Thailand. TNI Information Technology graduate with Second-Class Honors. Frontend, backend APIs and data interfaces. Learning Go, Rust and Japanese; JLPT N2 is a long-term goal.'),picture('s02','02 / system map'),picture('ecosystem','System Map: web products — Siam Luxe and AI Knowledge Base; data interfaces — Finance Dashboard; travel experiences — Sakura Trails and Roam America; terminal systems — Nexus Tech.'),project_branches(),picture('s03','03 / projects')]
+    parts += ['</div>',
+              '## 01 · Whoami',
+              '**Pavornprat Mokarat (Aon)** · Full-stack developer based in Thailand.',
+              'I build tools for planning trips, managing orders and finding information in documents. My work spans frontend interfaces, backend APIs and data visualization.',
+              '[Browse the world map](https://araxis07.github.io/?view=explore#system-map) · [Professional view and print](https://araxis07.github.io/?view=professional) · [Contact me](mailto:pavornprat.aa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pavornprat/)',
+              '## 02 · System map',
+              picture('ecosystem','Seven projects across web products, data interfaces, travel experiences and terminal systems. Each branch has a text link below.'),
+              project_branches(), '## 03 · Selected projects']
+    picks = [('siam','siam-reservations','Siam Lux reservations'),
+             ('ai','cases/ai-answer','AI Knowledge Base · sample citation'),
+             ('usa','roam-america-home','Roam America')]
+    base = HIGHLIGHTS['preview_base']
+    parts.append('<p align="center">'+' '.join(
+        f'<a href="https://araxis07.github.io/#case-study-{slug}"><img alt="{escape(alt)}" width="32%" src="{base}{file}.webp"></a>'
+        for slug,file,alt in picks)+'</p>')
+    parts.append('Start with [Siam Lux checkout](https://araxis07.github.io/#case-study-siam), [AI Knowledge Base and sample citations](https://araxis07.github.io/#case-study-ai) or [Roam America offline planning](https://araxis07.github.io/#case-study-usa).')
     for i,(name,repo,category,description,stack,status) in enumerate(PROJECTS,1):
-        parts += [f'<a href="https://github.com/araxis07/{repo}">\n'+picture(f'project-{i:02}',f'{name} — {description} {status} Open repository.')+'\n</a>']
-        parts += [project_details(HIGHLIGHTS['projects'][i-1])]
-    parts+=['<p align="right"><a href="https://araxis07.github.io"><strong>View case studies on my portfolio →</strong></a></p>',
-    '<details>\n<summary><strong>More projects from my previous profile</strong></summary>\n\n- [Japan Travel Guide](https://github.com/araxis07/Website-Japan)\n- [Sitcam Project](https://github.com/araxis07/Sitcam-Project)\n\n</details>',
-    picture('s04','04 / telemetry'),
-    picture('telemetry','Public GitHub snapshot '+STATS['snapshot_date']+': primary language distribution by repository count and public repositories grouped by creation year.'),
-    picture('github-stats','Public GitHub statistics: repository count, primary languages, featured projects, repository stars, authored public pull requests and authored public issues.'),
-    '''<details>
-<summary><strong>Data sources and counting definitions</strong></summary>
+        project=HIGHLIGHTS['projects'][i-1]
+        assert project['repository']==f'https://github.com/araxis07/{repo}'
+        item=next(p for b in SYSTEM_MAP['branches'] for p in b['projects'] if p['repo']==repo)
+        parts += [f"### [{name}]({project['repository']})",
+                  f"{description} {status}",
+                  f"{stack} · [Case study](https://araxis07.github.io/#{item['case_study']})",
+                  project_details(project)]
+    stars=sum(r['stars'] for r in STATS['repositories'])
+    star_label='star' if stars==1 else 'stars'
+    parts += ['[More work on GitHub](https://github.com/araxis07?tab=repositories) · [Sitcam Project](https://github.com/araxis07/Sitcam-Project)',
+              '## 04 · Telemetry',
+              f"Public snapshot for {STATS['snapshot_date']} · {len(STATS['repositories'])} repositories · {stars} {star_label} · {STATS['public_commits_ytd']} indexed commits in {STATS['snapshot_date'][:4]} · {STATS['authored_public_pull_requests']} PRs authored · {STATS['merged_public_pull_requests']} merged · {STATS['authored_public_issues']} issues authored.",
+              picture('telemetry','Repository languages and creation years. Exact values and counting rules follow.'),
+              '<details>\n<summary>Languages, counts and source data</summary>\n\n'
+              + ' · '.join(f"{name} {count}" for name,count in Counter(r['language'] or 'Unclassified' for r in STATS['repositories']).most_common())
+              + '\n\nEach repository counts once under its primary language. The chart groups the current public repositories by creation year. Commit counts reflect public search results and may differ from the contribution calendar.\n\n[Snapshot](data/github-stats.json) · [Method and schedule](docs/telemetry.md)\n\n</details>',
+              '## 05 · The route']
+    for entry in HIGHLIGHTS['route']:
+        parts.append(f"**{entry['title']}** · {entry['label'].split(' / ')[-1].title()}  \n{entry['description']}")
+    parts += [credentials_and_languages(),'### Beyond engineering',
+              'I study finance, economics and business analytics. I explore those interests through the transaction charts in [Finance Dashboard](https://araxis07.github.io/#case-study-finance) and business decisions in [Nexus Tech](https://araxis07.github.io/#case-study-nexus).',
+              '[Selected courses in finance and analytics](https://araxis07.github.io/#credentials) · BUS601, BUS607 and BUS610',
+              '## 06 · Stack']
 
-- [Public GitHub snapshot and source URLs](data/github-stats.json)
-- Language shares count each current public repository once, using GitHub's primary-language label.
-- Creation-year bars group the current public repositories by their creation date.
-- Stars cover owned public repositories; authored PR and issue totals cover public GitHub repositories.
-- [How to refresh the snapshot](docs/telemetry.md)
+    parts+=['''**Frontend** · Next.js · React · TypeScript · JavaScript · Tailwind CSS · Material UI
 
-</details>''',
-    picture('s05','05 / the route'),picture('route','TNI B.Sc. Information Technology 2021–2025, GPAX 3.45, Second-Class Honors. Teaching Assistant June 2021–October 2024. Four-month IT Support internship at Suvarnabhumi Airport December 2024–March 2025. Akamonkai Japanese Language School, Tokyo, January–December 2026; JLPT N2 is a learning goal.'),credentials_and_languages(),picture('s06','06 / stack'),picture('stack','Languages: TypeScript, JavaScript, Python, Go, Rust, Ruby, SQL. Frontend: Next.js, React, Tailwind CSS and Material UI. Backend: Node.js, NestJS and Express. Data: PostgreSQL, Supabase, MySQL, SQLite and pgvector. Testing: Playwright and Postman. Delivery: Git, GitHub, GitHub Actions, CI/CD pipelines, Docker and Vite.')]
-    parts+=['''**Core:** Next.js · React · TypeScript · JavaScript · Node.js · Tailwind CSS · PostgreSQL · Supabase
+**Backend and data** · Node.js · NestJS · Express · PostgreSQL · Supabase · MySQL · SQLite · pgvector · SQL
 
-**Supporting tools & languages:** Python · Ruby · SQL · Git / GitHub · Playwright · Postman · GitHub Actions · CI/CD pipelines
+**Tools and languages** · Python · Ruby · Git / GitHub · Playwright · Postman · GitHub Actions · CI/CD pipelines · Docker · Vite
 
-**Ongoing learning:** Go · Rust. The project details above show the technologies used in each build.
+**Ongoing learning** · Go · Rust. Japanese is also part of my ongoing studies, with JLPT N2 as a long-term goal.
 
 <details>
 <summary><strong>Additional technologies</strong></summary>
 <br />
 
 `Python` `Java` `C` `C++` `C#` `Ruby` `Vue` `Angular` `Flutter` `Redux` `Chart.js` `FastAPI` `Flask` `MongoDB` `NumPy` `TensorFlow` `AWS` `Linux` `Vercel` `Figma` `Arduino` `Unity`
-
-Go and Rust are part of my ongoing learning.
 
 </details>''',picture('footer','Stay curious. Build with intent. ARAXIS07 / building beyond the horizon'),'''<div align="center">
   <a href="mailto:pavornprat.aa@gmail.com">Start a conversation</a> ·
