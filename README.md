@@ -44,15 +44,17 @@ I build tools for planning trips, managing orders and finding information in doc
 
 ## 03 · Selected projects
 
-| Project and source | Case study |
-| --- | :---: |
-| <a name="roam-america"></a>**[Roam America](https://github.com/araxis07/usa-travel-planner)**<br>Daily trip plans and offline guides for all 50 U.S. states. | [Read ↗](https://araxis07.github.io/#case-study-usa "Roam America case study") |
-| <a name="siam-lux"></a>**[Siam Lux](https://github.com/araxis07/Siam-Luxe)**<br>Restaurant ordering, reservations and staff tools. | [Read ↗](https://araxis07.github.io/#case-study-siam "Siam Lux case study") |
-| <a name="ai-knowledge-base"></a>**[AI Knowledge Base](https://github.com/araxis07/AI-Knowledge)**<br>Private document search with citations for AI answers. | [Read ↗](https://araxis07.github.io/#case-study-ai "AI Knowledge Base case study") |
-| <a name="nexus-tech"></a>**[Nexus Tech](https://github.com/araxis07/Nexus-Tech)**<br>An offline business simulation with SQLite saves. | [Read ↗](https://araxis07.github.io/#case-study-nexus "Nexus Tech case study") |
-| <a name="finance-dashboard"></a>**[Finance Dashboard](https://github.com/araxis07/finance-dashboard)**<br>Spending charts, a local ledger and simulated file imports. | [Read ↗](https://araxis07.github.io/#case-study-finance "Finance Dashboard case study") |
-| <a name="japan-travel"></a>**[Japan Travel](https://github.com/araxis07/Website-Japan)**<br>Guides to 47 prefectures and offline itinerary exports. | [Read ↗](https://araxis07.github.io/#case-study-japan-travel "Japan Travel case study") |
-| <a name="sakura-trails"></a>**[Sakura Trails](https://github.com/araxis07/Japan-sakura-trails)**<br>Interactive maps and trip planning for 93 destinations. | [Read ↗](https://araxis07.github.io/#case-study-sakura "Sakura Trails case study") |
+<table>
+<thead><tr><th align="left" width="760">Project and source</th><th align="center" width="110">Case study</th></tr></thead>
+<tbody>
+<tr><td><a name="roam-america"></a><strong><a href="https://github.com/araxis07/usa-travel-planner">Roam America</a></strong><br>Daily trip plans and offline guides for all 50 U.S. states.</td><td align="center"><a href="https://araxis07.github.io/#case-study-usa" title="Roam America case study" aria-label="Read the Roam America case study">Read</a></td></tr>
+<tr><td><a name="siam-lux"></a><strong><a href="https://github.com/araxis07/Siam-Luxe">Siam Lux</a></strong><br>Restaurant ordering, reservations and staff tools.</td><td align="center"><a href="https://araxis07.github.io/#case-study-siam" title="Siam Lux case study" aria-label="Read the Siam Lux case study">Read</a></td></tr>
+<tr><td><a name="ai-knowledge-base"></a><strong><a href="https://github.com/araxis07/AI-Knowledge">AI Knowledge Base</a></strong><br>Private document search with citations for AI answers.</td><td align="center"><a href="https://araxis07.github.io/#case-study-ai" title="AI Knowledge Base case study" aria-label="Read the AI Knowledge Base case study">Read</a></td></tr>
+<tr><td><a name="nexus-tech"></a><strong><a href="https://github.com/araxis07/Nexus-Tech">Nexus Tech</a></strong><br>An offline business simulation with SQLite saves.</td><td align="center"><a href="https://araxis07.github.io/#case-study-nexus" title="Nexus Tech case study" aria-label="Read the Nexus Tech case study">Read</a></td></tr>
+<tr><td><a name="finance-dashboard"></a><strong><a href="https://github.com/araxis07/finance-dashboard">Finance Dashboard</a></strong><br>Spending charts, a local ledger and simulated file imports.</td><td align="center"><a href="https://araxis07.github.io/#case-study-finance" title="Finance Dashboard case study" aria-label="Read the Finance Dashboard case study">Read</a></td></tr>
+<tr><td><a name="japan-travel"></a><strong><a href="https://github.com/araxis07/Website-Japan">Japan Travel</a></strong><br>Guides to 47 prefectures and offline itinerary exports.</td><td align="center"><a href="https://araxis07.github.io/#case-study-japan-travel" title="Japan Travel case study" aria-label="Read the Japan Travel case study">Read</a></td></tr>
+<tr><td><a name="sakura-trails"></a><strong><a href="https://github.com/araxis07/Japan-sakura-trails">Sakura Trails</a></strong><br>Interactive maps and trip planning for 93 destinations.</td><td align="center"><a href="https://araxis07.github.io/#case-study-sakura" title="Sakura Trails case study" aria-label="Read the Sakura Trails case study">Read</a></td></tr>
+</tbody></table>
 
 <details>
 <summary>Technical notes, status and screenshots</summary>

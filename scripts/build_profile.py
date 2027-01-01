@@ -387,7 +387,13 @@ def readme():
     nodes = {p['repo']:p for branch in SYSTEM_MAP['branches'] for p in branch['projects']}
     if entries.keys() != cards.keys() or cards.keys() != nodes.keys() or cards.keys() != summaries.keys():
         raise ValueError("The project index, highlights and system map must describe the same repositories")
-    rows = ['| Project and source | Case study |', '| --- | :---: |']
+    # These are preferred column widths. GitHub can shrink both columns on a phone.
+    rows = [
+        '<table>',
+        '<thead><tr><th align="left" width="760">Project and source</th>'
+        '<th align="center" width="110">Case study</th></tr></thead>',
+        '<tbody>',
+    ]
     notes = ['<details>', '<summary>Technical notes, status and screenshots</summary>', '']
     for repo,summary in summaries.items():
         name,_,_,description,stack,status = entries[repo]
@@ -396,8 +402,15 @@ def readme():
             raise ValueError(f'Unexpected repository for {name}')
         case = 'https://araxis07.github.io/#'+nodes[repo]['case_study']
         anchor = name.lower().replace(' ','-')
-        rows.append(f'| <a name="{anchor}"></a>**[{name}]({project["repository"]})**<br>{summary} | [Read ↗]({case} "{name} case study") |')
+        rows.append(
+            f'<tr><td><a name="{escape(anchor)}"></a>'
+            f'<strong><a href="{escape(project["repository"])}">{escape(name)}</a></strong>'
+            f'<br>{escape(summary)}</td>'
+            f'<td align="center"><a href="{escape(case)}" title="{escape(name)} case study" '
+            f'aria-label="Read the {escape(name)} case study">Read</a></td></tr>'
+        )
         notes += [project_details(project, description, stack, status), '']
+    rows.append('</tbody></table>')
     notes.append('</details>')
     parts += ['\n'.join(rows), '\n'.join(notes)]
     stars=sum(r['stars'] for r in STATS['repositories'])
