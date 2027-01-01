@@ -23,7 +23,7 @@
 
 I build tools for planning trips, managing orders and finding information in documents. My work spans frontend interfaces, backend APIs and data visualization.
 
-[Browse the world map](https://araxis07.github.io/?view=explore#system-map) · [Professional view and print](https://araxis07.github.io/?view=professional) · [Contact me](mailto:pavornprat.aa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pavornprat/)
+[Selected projects](#03--selected-projects) · [Interactive world map](https://araxis07.github.io/#system-map)
 
 ## 02 · System map
 
@@ -44,18 +44,74 @@ I build tools for planning trips, managing orders and finding information in doc
 
 ## 03 · Selected projects
 
-<p align="center"><a href="https://araxis07.github.io/#case-study-siam"><img alt="Siam Lux reservations" width="32%" src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/siam-reservations.webp"></a> <a href="https://araxis07.github.io/#case-study-ai"><img alt="AI Knowledge Base · sample citation" width="32%" src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/ai-answer.webp"></a> <a href="https://araxis07.github.io/#case-study-usa"><img alt="Roam America" width="32%" src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-home.webp"></a></p>
+| Project and source | Case study |
+| --- | :---: |
+| <a name="roam-america"></a>**[Roam America](https://github.com/araxis07/usa-travel-planner)**<br>Daily trip plans and offline guides for all 50 U.S. states. | [Read ↗](https://araxis07.github.io/#case-study-usa "Roam America case study") |
+| <a name="siam-lux"></a>**[Siam Lux](https://github.com/araxis07/Siam-Luxe)**<br>Restaurant ordering, reservations and staff tools. | [Read ↗](https://araxis07.github.io/#case-study-siam "Siam Lux case study") |
+| <a name="ai-knowledge-base"></a>**[AI Knowledge Base](https://github.com/araxis07/AI-Knowledge)**<br>Private document search with citations for AI answers. | [Read ↗](https://araxis07.github.io/#case-study-ai "AI Knowledge Base case study") |
+| <a name="nexus-tech"></a>**[Nexus Tech](https://github.com/araxis07/Nexus-Tech)**<br>An offline business simulation with SQLite saves. | [Read ↗](https://araxis07.github.io/#case-study-nexus "Nexus Tech case study") |
+| <a name="finance-dashboard"></a>**[Finance Dashboard](https://github.com/araxis07/finance-dashboard)**<br>Spending charts, a local ledger and simulated file imports. | [Read ↗](https://araxis07.github.io/#case-study-finance "Finance Dashboard case study") |
+| <a name="japan-travel"></a>**[Japan Travel](https://github.com/araxis07/Website-Japan)**<br>Guides to 47 prefectures and offline itinerary exports. | [Read ↗](https://araxis07.github.io/#case-study-japan-travel "Japan Travel case study") |
+| <a name="sakura-trails"></a>**[Sakura Trails](https://github.com/araxis07/Japan-sakura-trails)**<br>Interactive maps and trip planning for 93 destinations. | [Read ↗](https://araxis07.github.io/#case-study-sakura "Sakura Trails case study") |
 
-Start with [Siam Lux checkout](https://araxis07.github.io/#case-study-siam), [AI Knowledge Base and sample citations](https://araxis07.github.io/#case-study-ai) or [Roam America offline planning](https://araxis07.github.io/#case-study-usa).
+<details>
+<summary>Technical notes, status and screenshots</summary>
 
-### [Siam Lux](https://github.com/araxis07/Siam-Luxe)
+<details>
+<summary><strong>Roam America · USA Travel Planner</strong></summary>
+
+Explore all 50 U.S. states in five languages with daily itineraries, offline guides and local trip planning. Local planning works without an account. Cloud services are optional.
+
+**Stack** · React / TypeScript / Vite / optional Supabase
+
+**My role**
+
+I designed and engineered the product architecture, multilingual content model, discovery experience, state and place guides, daily planner, offline workflow, optional cloud trips, and quality pipeline.
+
+**Engineering**
+
+React 19 and TypeScript power the interface; Vite produces localized static pages; Leaflet supports maps; browser storage and a service worker enable local-first planning; optional Supabase services add account copies and expiring shared snapshots.
+
+**Scope**
+
+CONTENT: 50 states · 150 places · LOCALIZATION: Five languages · DELIVERY: 1,005 prerendered pages
+
+**Delivered**
+
+- 50 state guides, 150 place profiles, and 450 credited local photographs
+- Search, filters, favorites, comparison, route-aware daily planning, backups, printing, and offline reading
+- Five-language interfaces, optional cloud sharing, a local Content Studio, Playwright, axe, and CI
+
+**Current status**
+
+The feature-rich local-first build is implemented and verified. Public hosting, production environment configuration, and activation of the optional Supabase account services remain before launch.
+
+**How it works**
+
+Static guides → Daily planner → Local trip → Optional cloud sync
+
+[Read the offline tests](https://github.com/araxis07/usa-travel-planner/blob/f437635ffe537487d9f0bbb421789c016ecb6324/tests/production/offline-fallback.spec.ts)
+
+**Interface screenshots**
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-home.webp" width="460" alt="Roam America discovery homepage with Monument Valley hero and trip search controls" /><br /><sub>Discovery homepage · captured from Roam America v3</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-planner.webp" width="460" alt="Roam America daily planner with California activities and route controls" /><br /><sub>Daily itinerary workspace · captured from Roam America v3</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/roam-offline.webp" width="460" alt="Roam America · USA Travel Planner · Offline storage controls · sample California trip" /><br /><sub>Offline storage controls · sample California trip</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/roam-cloud.webp" width="460" alt="Roam America · USA Travel Planner · Optional account sign-in · local UI preview" /><br /><sub>Optional account sign-in · local UI preview</sub></p>
+
+[View source code](https://github.com/araxis07/usa-travel-planner) · [Read this case study](https://araxis07.github.io/#case-study-usa)
+
+</details>
+
+<details>
+<summary><strong>Siam Lux</strong></summary>
 
 Multilingual Thai dining platform with ordering, reservations, member accounts and admin workflows. Live services and deployment require configuration.
 
-Next.js / TypeScript / Supabase / PostgreSQL · [Case study](https://araxis07.github.io/#case-study-siam)
-
-<details>
-<summary><strong>Siam Lux · role, engineering &amp; evidence</strong></summary>
+**Stack** · Next.js / TypeScript / Supabase / PostgreSQL
 
 **My role**
 
@@ -101,14 +157,12 @@ Menu & cart → Checkout → PostgreSQL → Admin workspace
 
 </details>
 
-### [AI Knowledge Base](https://github.com/araxis07/AI-Knowledge)
+<details>
+<summary><strong>AI Knowledge Base</strong></summary>
 
 Private document workspaces, hybrid search and grounded AI answers with visible source citations. Live AI flows require provider configuration.
 
-Next.js / Supabase / pgvector / Playwright · [Case study](https://araxis07.github.io/#case-study-ai)
-
-<details>
-<summary><strong>AI Knowledge Base · role, engineering &amp; evidence</strong></summary>
+**Stack** · Next.js / Supabase / pgvector / Playwright
 
 **My role**
 
@@ -150,14 +204,12 @@ Document upload → Text chunks → Hybrid search → Cited answer
 
 </details>
 
-### [Nexus Tech](https://github.com/araxis07/Nexus-Tech)
+<details>
+<summary><strong>Nexus Tech</strong></summary>
 
 Offline business simulation with deterministic systems, company strategy, campaigns and SQLite saves. Stable Alpha. Playtesting and pacing checks remain.
 
-Python / Rich / Typer / SQLite · [Case study](https://araxis07.github.io/#case-study-nexus)
-
-<details>
-<summary><strong>Nexus Tech · role, engineering &amp; evidence</strong></summary>
+**Stack** · Python / Rich / Typer / SQLite
 
 **My role**
 
@@ -197,14 +249,12 @@ Player action → Turn simulation → SQLite save → CLI or 2D view
 
 </details>
 
-### [Finance Dashboard](https://github.com/araxis07/finance-dashboard)
+<details>
+<summary><strong>Finance Dashboard</strong></summary>
 
 Income, expense and transaction views with category charts, file upload UI and local persistence. Frontend MVP with simulated file parsing and local storage.
 
-Next.js / Tailwind CSS / Zustand / Recharts · [Case study](https://araxis07.github.io/#case-study-finance)
-
-<details>
-<summary><strong>Finance Dashboard · role, engineering &amp; evidence</strong></summary>
+**Stack** · Next.js / Tailwind CSS / Zustand / Recharts
 
 **My role**
 
@@ -246,14 +296,57 @@ Transaction form → Zustand store → Browser storage → Charts & ledger
 
 </details>
 
-### [Sakura Trails](https://github.com/araxis07/Japan-sakura-trails)
+<details>
+<summary><strong>Japan Travel</strong></summary>
+
+A first-visit guide to all 47 prefectures, with eight languages, street maps and daily plans. Itineraries are local and can be exported for offline use.
+
+**Stack** · Next.js / TypeScript / Leaflet / Three.js
+
+**My role**
+
+I built the travel guide and day planner for first-time visitors to Japan.
+
+**Engineering**
+
+Next.js and TypeScript power multilingual guides, Leaflet maps and a local itinerary with HTML, calendar and JSON exports.
+
+**Scope**
+
+COVERAGE: 47 prefectures · LANGUAGES: Eight · TRIPS: Local storage and export
+
+**Delivered**
+
+- First-visit advice and regional guides
+- Daily stops, accommodation, notes and budget estimates
+- Offline itineraries, calendar export and backup files
+
+**Current status**
+
+Runs locally. Personal itineraries stay in the browser unless exported.
+
+**How it works**
+
+Prefecture guide → Daily stops → Local itinerary → Offline HTML export
+
+[Read the export tests](https://github.com/araxis07/Website-Japan/blob/bea9a53e70d3e4b42eecb9d4542c53958979cf24/tests/international.spec.ts)
+
+**Interface screenshots**
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/japan-travel-arrival.webp" width="460" alt="Japan Travel · Arrival guide" /><br /><sub>Arrival guide</sub></p>
+
+<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/japan-travel-planner.webp" width="460" alt="Japan Travel · Itinerary planner" /><br /><sub>Itinerary planner</sub></p>
+
+[View source code](https://github.com/araxis07/Website-Japan) · [Read this case study](https://araxis07.github.io/#case-study-japan-travel)
+
+</details>
+
+<details>
+<summary><strong>Sakura Trails</strong></summary>
 
 Japan travel guide with 93 destinations, four languages, a seasonal 3D landscape and local trip planning. Trip plans stay in the browser. Bookings are out of scope.
 
-React / TypeScript / Three.js / Leaflet · [Case study](https://araxis07.github.io/#case-study-sakura)
-
-<details>
-<summary><strong>Sakura Trails · role, engineering &amp; evidence</strong></summary>
+**Stack** · React / TypeScript / Three.js / Leaflet
 
 **My role**
 
@@ -292,102 +385,6 @@ Regional guide → Selected places → Local itinerary → Backup or share
 [View source code](https://github.com/araxis07/Japan-sakura-trails) · [Read this case study](https://araxis07.github.io/#case-study-sakura)
 
 </details>
-
-### [Roam America](https://github.com/araxis07/usa-travel-planner)
-
-Explore all 50 U.S. states in five languages with daily itineraries, offline guides and local trip planning. Local planning works without an account. Cloud services are optional.
-
-React / TypeScript / Vite / optional Supabase · [Case study](https://araxis07.github.io/#case-study-usa)
-
-<details>
-<summary><strong>Roam America · USA Travel Planner · role, engineering &amp; evidence</strong></summary>
-
-**My role**
-
-I designed and engineered the product architecture, multilingual content model, discovery experience, state and place guides, daily planner, offline workflow, optional cloud trips, and quality pipeline.
-
-**Engineering**
-
-React 19 and TypeScript power the interface; Vite produces localized static pages; Leaflet supports maps; browser storage and a service worker enable local-first planning; optional Supabase services add account copies and expiring shared snapshots.
-
-**Scope**
-
-CONTENT: 50 states · 150 places · LOCALIZATION: Five languages · DELIVERY: 1,005 prerendered pages
-
-**Delivered**
-
-- 50 state guides, 150 place profiles, and 450 credited local photographs
-- Search, filters, favorites, comparison, route-aware daily planning, backups, printing, and offline reading
-- Five-language interfaces, optional cloud sharing, a local Content Studio, Playwright, axe, and CI
-
-**Current status**
-
-The feature-rich local-first build is implemented and verified. Public hosting, production environment configuration, and activation of the optional Supabase account services remain before launch.
-
-**How it works**
-
-Static guides → Daily planner → Local trip → Optional cloud sync
-
-[Read the offline tests](https://github.com/araxis07/usa-travel-planner/blob/f437635ffe537487d9f0bbb421789c016ecb6324/tests/production/offline-fallback.spec.ts)
-
-**Interface screenshots**
-
-<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-home.webp" width="460" alt="Roam America discovery homepage with Monument Valley hero and trip search controls" /><br /><sub>Discovery homepage · captured from Roam America v3</sub></p>
-
-<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/roam-america-planner.webp" width="460" alt="Roam America daily planner with California activities and route controls" /><br /><sub>Daily itinerary workspace · captured from Roam America v3</sub></p>
-
-<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/roam-offline.webp" width="460" alt="Roam America · USA Travel Planner · Offline storage controls · sample California trip" /><br /><sub>Offline storage controls · sample California trip</sub></p>
-
-<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/cases/roam-cloud.webp" width="460" alt="Roam America · USA Travel Planner · Optional account sign-in · local UI preview" /><br /><sub>Optional account sign-in · local UI preview</sub></p>
-
-[View source code](https://github.com/araxis07/usa-travel-planner) · [Read this case study](https://araxis07.github.io/#case-study-usa)
-
-</details>
-
-### [Japan Travel](https://github.com/araxis07/Website-Japan)
-
-A first-visit guide to all 47 prefectures, with eight languages, street maps and daily plans. Itineraries are local and can be exported for offline use.
-
-Next.js / TypeScript / Leaflet / Three.js · [Case study](https://araxis07.github.io/#case-study-japan-travel)
-
-<details>
-<summary><strong>Japan Travel · role, engineering &amp; evidence</strong></summary>
-
-**My role**
-
-I built the travel guide and day planner for first-time visitors to Japan.
-
-**Engineering**
-
-Next.js and TypeScript power multilingual guides, Leaflet maps and a local itinerary with HTML, calendar and JSON exports.
-
-**Scope**
-
-COVERAGE: 47 prefectures · LANGUAGES: Eight · TRIPS: Local storage and export
-
-**Delivered**
-
-- First-visit advice and regional guides
-- Daily stops, accommodation, notes and budget estimates
-- Offline itineraries, calendar export and backup files
-
-**Current status**
-
-Runs locally. Personal itineraries stay in the browser unless exported.
-
-**How it works**
-
-Prefecture guide → Daily stops → Local itinerary → Offline HTML export
-
-[Read the export tests](https://github.com/araxis07/Website-Japan/blob/bea9a53e70d3e4b42eecb9d4542c53958979cf24/tests/international.spec.ts)
-
-**Interface screenshots**
-
-<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/japan-travel-arrival.webp" width="460" alt="Japan Travel · Arrival guide" /><br /><sub>Arrival guide</sub></p>
-
-<p><img src="https://raw.githubusercontent.com/araxis07/araxis07.github.io/5a37cbeec4cd290f40308138cefb239b0406b981/assets/japan-travel-planner.webp" width="460" alt="Japan Travel · Itinerary planner" /><br /><sub>Itinerary planner</sub></p>
-
-[View source code](https://github.com/araxis07/Website-Japan) · [Read this case study](https://araxis07.github.io/#case-study-japan-travel)
 
 </details>
 

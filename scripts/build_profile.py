@@ -307,11 +307,11 @@ def picture(name,alt):
   <img src="{base}/light/desktop/{name}.svg" width="100%" alt="{escape(alt,quote=True)}" />
 </picture>'''
 
-def project_details(project):
+def project_details(project, description, stack, status):
     parts = [
         '<details>',
-        '<summary><strong>'+escape(project['name'])+' · role, engineering &amp; evidence</strong></summary>',
-        '',
+        '<summary><strong>'+escape(project['name'])+'</strong></summary>',
+        '', description+' '+status, '', '**Stack** · '+stack, '',
         '**My role**', '', project['role'], '',
         '**Engineering**', '', project['approach'], '',
         '**Scope**', '',
@@ -367,26 +367,39 @@ def readme():
               '## 01 · Whoami',
               '**Pavornprat Mokarat (Aon)** · Full-stack developer based in Thailand.',
               'I build tools for planning trips, managing orders and finding information in documents. My work spans frontend interfaces, backend APIs and data visualization.',
-              '[Browse the world map](https://araxis07.github.io/?view=explore#system-map) · [Professional view and print](https://araxis07.github.io/?view=professional) · [Contact me](mailto:pavornprat.aa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pavornprat/)',
+              '[Selected projects](#03--selected-projects) · [Interactive world map](https://araxis07.github.io/#system-map)',
               '## 02 · System map',
               picture('ecosystem','Seven projects across web products, data interfaces, travel experiences and terminal systems. Each branch has a text link below.'),
               project_branches(), '## 03 · Selected projects']
-    picks = [('siam','siam-reservations','Siam Lux reservations'),
-             ('ai','cases/ai-answer','AI Knowledge Base · sample citation'),
-             ('usa','roam-america-home','Roam America')]
-    base = HIGHLIGHTS['preview_base']
-    parts.append('<p align="center">'+' '.join(
-        f'<a href="https://araxis07.github.io/#case-study-{slug}"><img alt="{escape(alt)}" width="32%" src="{base}{file}.webp"></a>'
-        for slug,file,alt in picks)+'</p>')
-    parts.append('Start with [Siam Lux checkout](https://araxis07.github.io/#case-study-siam), [AI Knowledge Base and sample citations](https://araxis07.github.io/#case-study-ai) or [Roam America offline planning](https://araxis07.github.io/#case-study-usa).')
-    for i,(name,repo,category,description,stack,status) in enumerate(PROJECTS,1):
-        project=HIGHLIGHTS['projects'][i-1]
-        assert project['repository']==f'https://github.com/araxis07/{repo}'
-        item=next(p for b in SYSTEM_MAP['branches'] for p in b['projects'] if p['repo']==repo)
-        parts += [f"### [{name}]({project['repository']})",
-                  f"{description} {status}",
-                  f"{stack} · [Case study](https://araxis07.github.io/#{item['case_study']})",
-                  project_details(project)]
+    # Keep the index readable in the narrow GitHub Overview column.
+    # The full notes retain the original scope, stack, status and captures.
+    summaries = {
+        'usa-travel-planner': 'Daily trip plans and offline guides for all 50 U.S. states.',
+        'Siam-Luxe': 'Restaurant ordering, reservations and staff tools.',
+        'AI-Knowledge': 'Private document search with citations for AI answers.',
+        'Nexus-Tech': 'An offline business simulation with SQLite saves.',
+        'finance-dashboard': 'Spending charts, a local ledger and simulated file imports.',
+        'Website-Japan': 'Guides to 47 prefectures and offline itinerary exports.',
+        'Japan-sakura-trails': 'Interactive maps and trip planning for 93 destinations.',
+    }
+    entries = {entry[1]:entry for entry in PROJECTS}
+    cards = {p['repository'].rsplit('/',1)[1]:p for p in HIGHLIGHTS['projects']}
+    nodes = {p['repo']:p for branch in SYSTEM_MAP['branches'] for p in branch['projects']}
+    if entries.keys() != cards.keys() or cards.keys() != nodes.keys() or cards.keys() != summaries.keys():
+        raise ValueError("The project index, highlights and system map must describe the same repositories")
+    rows = ['| Project and source | Case study |', '| --- | :---: |']
+    notes = ['<details>', '<summary>Technical notes, status and screenshots</summary>', '']
+    for repo,summary in summaries.items():
+        name,_,_,description,stack,status = entries[repo]
+        project = cards[repo]
+        if project['repository'] != f'https://github.com/araxis07/{repo}':
+            raise ValueError(f'Unexpected repository for {name}')
+        case = 'https://araxis07.github.io/#'+nodes[repo]['case_study']
+        anchor = name.lower().replace(' ','-')
+        rows.append(f'| <a name="{anchor}"></a>**[{name}]({project["repository"]})**<br>{summary} | [Read ↗]({case} "{name} case study") |')
+        notes += [project_details(project, description, stack, status), '']
+    notes.append('</details>')
+    parts += ['\n'.join(rows), '\n'.join(notes)]
     stars=sum(r['stars'] for r in STATS['repositories'])
     star_label='star' if stars==1 else 'stars'
     parts += ['[More work on GitHub](https://github.com/araxis07?tab=repositories) · [Sitcam Project](https://github.com/araxis07/Sitcam-Project)',
